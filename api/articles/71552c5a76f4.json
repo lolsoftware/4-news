@@ -1,0 +1,13 @@
+{
+  "id": "71552c5a76f4",
+  "title": "Samsung będzie cię zaczepiał jeżeli nie podładujesz telefonu",
+  "originalTitle": "Samsung będzie cię zaczepiał jeżeli nie podładujesz telefonu",
+  "source": "Antyweb",
+  "category": "Tech",
+  "url": "https://antyweb.pl/samsung-bedzie-cie-zaczepial-jezeli-nie-podladujesz-telefonu",
+  "publishedAt": "2026-11-28T04:45:26.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div data-v-0e81b5a5=\"\"> <p data-v-0e81b5a5=\"\">Samsung wprowadza nową serię powiadomień do swoich smartfonów. Teraz dostaniesz alert, gdy nie podłączyć urządzenia o swojej zwyczajowej porze.</p> <!----> <!----> </div><div data-v-0e81b5a5=\"\"><p>Samsung lubi dokładać do One UI funkcje, których przydatność jest co najmniej dyskusyjna. Niedawnym przykładem jest wyświetlanie powiadomień o Samsung Care+ na urządzeniach, które upadły. Oczywiście ubezpieczenie nie działa wstecz, więc jest co najwyżej poradą na przyszłość. Teraz Samsung planuje dodać kolejne powiadomienia. Smartfon będzie przypominał ci o tym, by podłączyć urządzenie do ładowania. W kodzie bety One UI 9.5 odkryto zapowiedź powiadomienia, które ma przypominać o przegapionym „zwykłym czasie ładowania”.</p>  <h2>Samsung wyśle ci kolejny alert. Tym razem chodzi o ładowanie telefonu</h2> <p>Według analizy kodu aplikacji Device Care (wersja 13.9.00.12) alert ma pojawiać się wtedy, gdy bateria spadnie do 20–30%, telefon nie jest ładowany, a tryby oszczędzania energii są wyłączone. Co więcej, komunikat w założeniu będzie inteligentniejszy niż proste „naładuj telefon”. Kod wskazuje, że system będzie zaglądać do domyślnego kalendarza i podpowiadać, że baterii może zabraknąć na trening, spotkanie, seans w kinie albo koncert. Jeśli w kalendarzu nie ma pasującego wydarzenia, pojawi się ogólne ostrzeżenie: „Przegapiłeś swój zwykły czas ładowania”.</p> <p>Mechanika ma opierać się na personalizowanych sugestiach. Telefon przez cztery tygodnie ma uczyć się z historii ładowania, zapisywanej przez aplikację Smart suggestions, a następnie sprawdzać, czy aktualna godzina wpada w wyuczone okno. Jeśli tak, to zobaczymy alert. Nie będzie to jednak spam. Po odrzuceniu powiadomienie nie wróci przez następne 24 godziny.</p> </div></div>",
+  "image": "images/7e58d903a8bb.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
