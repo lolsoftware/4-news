@@ -1,0 +1,13 @@
+{
+  "id": "76cb8a6d545b",
+  "title": "PocketBase has moved off GitHub",
+  "originalTitle": "PocketBase has moved off GitHub",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+  "publishedAt": "2026-11-28T22:12:15.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div data-testid=\"markdown-body\" data-team-hovercards-enabled=\"true\" data-turbolinks=\"false\"><p dir=\"auto\">Hello!</p>\n<p dir=\"auto\">The repository has moved to <a href=\"https://ganigeorgiev.com/pocketbase/pocketbase\" rel=\"nofollow\">https://ganigeorgiev.com/pocketbase/pocketbase</a>.</p>\n<p dir=\"auto\">New development happens only at <a href=\"https://ganigeorgiev.com/pocketbase\" rel=\"nofollow\">https://ganigeorgiev.com/pocketbase</a>, there will be no GitHub mirror (or at least not maintained by me).</p>\n<p dir=\"auto\">If you were watching the repository for new releases or security updates, please note that you'll have to \"resubscribe\" in the new place. Sorry for the troubles this may cause.</p></div></div>",
+  "image": "images/1ce0d8c71166.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}

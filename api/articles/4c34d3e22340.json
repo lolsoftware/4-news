@@ -1,0 +1,13 @@
+{
+  "id": "4c34d3e22340",
+  "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+  "originalTitle": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://github.com/petabyt/clanker-rkqemu",
+  "publishedAt": "2026-11-29T04:52:21.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><p dir=\"auto\">Qemu platform support implemented for the RK3588. Goal is to get unmodified Armbian Ubuntu images booting to desktop.</p><p dir=\"auto\">Mostly done by GLM5.3. I gave it the leaked RK3588 TRM and ARM v8a profile spec split up into text files for referencing.</p><p dir=\"auto\">Build system is setup so that a small patch (qemu.patch) is applied to the qemu submodule, and src/ is symlinked to <code>qemu/hw/arm/rk3588</code></p><div data-snippet-clipboard-copy-content=\"# Run a genbook image (based on the rk bootloader)\n./rk3588-qemu-x86_64.AppImage -M rk3588 -bios rk/genbook_demo.img -display gtk -serial stdio\n\n# Run a stock Armbian image with a GPU attached to PCI bus (native HDMI disconnected)\n./rk3588-qemu-x86_64.AppImage \\ -M rk3588,pcie-experimental=on,hdmi-connected=off \\ -device virtio-gpu-gl-pci,id=vgpu,bus=dw-pcie,addr=0.0,multifunction=on,xres=1280,yres=720 \\ -device virtio-keyboard-pci,bus=dw-pcie,addr=0.1 \\ -device virtio-tablet-pci,bus=dw-pcie,addr=0.2 \\ -netdev user,id=net0 \\ -device virtio-net-pci,netdev=net0,bus=dw-pcie,addr=0.3 \\ -drive if=sd,format=raw,file=Armbian_26.8.1_Orangepi5_resolute_current_6.18.43_kde-plasma_desktop.img \\ -display gtk,gl=on -serial stdio -monitor none\n\"><pre><code># Run a genbook image (based on the rk bootloader)\n./rk3588-qemu-x86_64.AppImage -M rk3588 -bios rk/genbook_demo.img -display gtk -serial stdio\n\n# Run a stock Armbian image with a GPU attached to PCI bus (native HDMI disconnected)\n./rk3588-qemu-x86_64.AppImage \\ -M rk3588,pcie-experimental=on,hdmi-connected=off \\ -device virtio-gpu-gl-pci,id=vgpu,bus=dw-pcie,addr=0.0,multifunction=on,xres=1280,yres=720 \\ -device virtio-keyboard-pci,bus=dw-pcie,addr=0.1 \\ -device virtio-tablet-pci,bus=dw-pcie,addr=0.2 \\ -netdev user,id=net0 \\ -device virtio-net-pci,netdev=net0,bus=dw-pcie,addr=0.3 \\ -drive if=sd,format=raw,file=Armbian_26.8.1_Orangepi5_resolute_current_6.18.43_kde-plasma_desktop.img \\ -display gtk,gl=on -serial stdio -monitor none\n\n</code></pre></div><p dir=\"auto\">16gb Orange Pi 5 is the current testing device. The Armbian image I tested with can be downloaded <a href=\"https://armbian.com/boards/orangepi5\" rel=\"nofollow\">here</a>.</p></div>",
+  "image": "images/9014520ff598.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
