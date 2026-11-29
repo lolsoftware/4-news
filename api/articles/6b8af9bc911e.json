@@ -1,0 +1,13 @@
+{
+  "id": "6b8af9bc911e",
+  "title": "A portable SCTP userland stack",
+  "originalTitle": "A portable SCTP userland stack",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://github.com/sctplab/usrsctp",
+  "publishedAt": "2026-11-29T15:51:41.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div data-hpc=\"true\" containertiming=\"hpc\"><article itemprop=\"text\">\n<p dir=\"auto\"><a href=\"https://scan.coverity.com/projects/usrsctp\" rel=\"nofollow\"><img src=\"https://camo.githubusercontent.com/693845c00bedac94325f97453c15d65a7400c0b44570deca8f52f6edcde5a475/68747470733a2f2f7363616e2e636f7665726974792e636f6d2f70726f6a656374732f31333433302f62616467652e737667\" alt=\"Coverity Scan Build Status\" data-canonical-src=\"https://scan.coverity.com/projects/13430/badge.svg\"></a></p>\n<p dir=\"auto\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/sctplab/usrsctp/workflows/Build%20with%20CMake/badge.svg\"><img src=\"https://github.com/sctplab/usrsctp/workflows/Build%20with%20CMake/badge.svg\" alt=\"GitHub Actions Build Status (CMake-based build only)\"></a></p>\n<p dir=\"auto\">This is a userland SCTP stack supporting FreeBSD, OpenBSD, Linux, Mac OS X and Windows.</p>\n<p dir=\"auto\">See <a href=\"https://github.com/sctplab/usrsctp/blob/master/Manual.md\">manual</a> for more information.</p>\n<p dir=\"auto\">The status of continuous integration testing is available from our <a href=\"http://buildbot.nplab.de:18010/#/console\" rel=\"nofollow\">Buildbot</a>.</p>\n</article></div></div>",
+  "image": "images/acdd49324e18.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
