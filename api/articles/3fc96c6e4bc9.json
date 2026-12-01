@@ -1,0 +1,13 @@
+{
+  "id": "3fc96c6e4bc9",
+  "title": "Amazon takes another shot at productivity software, this time with AI agents",
+  "originalTitle": "Amazon takes another shot at productivity software, this time with AI agents",
+  "source": "Ars Technica",
+  "category": "Tech",
+  "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+  "publishedAt": "2026-11-30T20:13:36.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <p>Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses.</p>\n<p>Quick Docs, Quick Sheets, and Quick Slides are part of <a href=\"https://quick.aws.com/sn\">AWS Quick</a>, an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automation, and a generative AI chatbot. Like other productivity suites aimed at businesses today, the new cloud-based apps include AI agents for aiding users. However, Amazon’s apps appear to emphasize users who rely on AI agents for core tasks, proactively making edits.</p>\n<p>“Agents can keep data up-to-date, leave comments or respond to them, and make tracked edits. Quick has its own cursor, so employees can see where agents are working at any given point in time,” Amazon’s announcement says.</p> <p>Amazon claims the AI agents will help productivity by performing tasks, such as keeping track of a project’s progress and previously made decisions and answering user questions and making recommendations. The agents can also highlight new information from an email or breaking news, for instance, that could impact a current draft.</p>\n<p>“For example, a sales lead could tag their agent to update a specific paragraph on a slide with feedback a customer shared over email the previous week, while a finance partner asks their agent to add new pricing details to a spreadsheet that was agreed on in a chat application,” the announcement says.</p>\n<p>Quick Docs will be available for preview in December, and Quick Sheets and Quick Slides will be available for preview in January. Users must have an AWS Quick subscription, which starts at $3 per month per user for AWS business customers.</p> </div></div>",
+  "image": "images/e11522b8d49a.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
