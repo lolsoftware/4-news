@@ -1,0 +1,13 @@
+{
+  "id": "ace6b6732f4a",
+  "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+  "originalTitle": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+  "source": "Ars Technica",
+  "category": "Tech",
+  "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+  "publishedAt": "2026-12-02T19:21:36.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <p>Google also promises more accurate translations with Gemini 4 Live Translate. In the S2S AutoMQM benchmark for translation quality, Gemini 4 Live Translate reached a score of 0.64 (on a scale of 0 to 1), improving on Gemini 3.5’s score of 0.54. Gemini is only slightly edged out by Qwen 3.8 in Google’s testing (0.66), but Qwen has almost twice the latency. Google claims Gemini 4 Live Translate is running near the Pareto frontier, meaning it offers the best possible mix of speed and latency in today’s AI translation models.</p>\n<p>Developers accessing these models in Google AI Studio and the Gemini Live API will also have an easier time localizing their work. Google has created a library of more than 2,000 voice presets. Teams paying for higher rate limits can also replicate custom voices with Gemini 4. For Gemini app users, Gemini 4 Live adds new local accent options in the US, UK, India, Indonesia, South Korea, and Brazil.</p> <p>The new models are being released today. Gemini 4 Live will be in the Gemini app, Antigravity, Search, AI Studio, and the API. Gemini 4 Live Translate is coming to the Google Translate app, AI Studio, the API, and Google Meet (with an AI subscription). Both models will be used on Google-powered smartglasses, which launch on December 10.</p> </div></div>",
+  "image": "images/c31d38b722fe.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}

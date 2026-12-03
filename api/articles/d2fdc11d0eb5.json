@@ -1,0 +1,13 @@
+{
+  "id": "d2fdc11d0eb5",
+  "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "originalTitle": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+  "source": "TechCrunch",
+  "category": "Tech",
+  "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+  "publishedAt": "2026-12-02T19:29:16.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div>\n<div><p><span>In Brief</span></p><div>\n<p>Posted:</p> <p><time datetime=\"2026-12-02T11:29:16-08:00\">11:29 AM PST · December 2, 2026</time></p></div>\n</div> <div>\n<p id=\"speakable-summary\">For the first week of November, Perplexity fended off a relentless AI-powered cyberattack, according to <a href=\"https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker\" target=\"_blank\" rel=\"noreferrer noopener nofollow\">a detailed postmortem published by the company on Wednesday</a>.</p>\n\n<p>In broad strokes, it’s a familiar story: The attacker spent a few days quietly gathering credentials, then started spamming Perplexity servers with attempts at privilege escalation, trying to gain enough access to hijack the company’s Amazon Bedrock account.</p> <p>The interesting wrinkle is that Perplexity was able to locate one of the command-and-control servers directing the attack, which had been left publicly exposed to the internet, so the company ended up with a remarkably comprehensive view of the campaign. The attack was carried out using an open source harness called Cairn, <a href=\"https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/\" target=\"_blank\" rel=\"noreferrer noopener\">similar to the Artex harness</a> that has been causing so many problems in recent weeks.</p>\n\n<p>At least two other companies were targeted in a similar way; neither is named in the report, referred to only as “Company A” and “Company B.” In each case, the goal was to compromise accounts that could access frontier models.</p>\n\n<p>Perplexity was able to successfully fend off the attack, but the report still makes for quite a read. It’s a reminder of just how bewildering an AI-powered attack can be — and how much chaos security officers have been dealing with over the past couple months.</p> </div> </div><div><div>\n\t<div> <div> <h3>Newsletters</h3> </div> <p>Subscribe for the industry’s biggest tech news</p>\n\t</div>\n\t<form method=\"POST\" action=\"/\"> </form> </div> <div>\n\n<h2>Related</h2> </div> <p>\n<h2 id=\"h-latest-in\">Latest in AI</h2>\n</p> </div></div>",
+  "image": "images/1ad4592abb08.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
