@@ -1,0 +1,13 @@
+{
+  "id": "6e493b1acc66",
+  "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+  "originalTitle": "Certificate Transparency Search: All CT Logs, Free JSON API",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://ctlogs.dev/",
+  "publishedAt": "2026-12-04T01:05:36.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <h2>What teams use ctlogs.dev for</h2> <p><b>Map the attack surface of many domains.</b> Run a client portfolio, a vendor list or your own estate through the API and get every hostname that ever had a certificate — for attack-surface assessments, third-party risk reviews and asset inventories.</p> <p><b>See what a domain looked like years ago.</b> Hostnames and certificates back to 2013, including hosts long gone from DNS — for penetration tests, incident investigations and due diligence.</p> <p><b>Protect a brand.</b> Check the domains you watch for new hostnames and certificates, and search certificate subjects by organization name to find what was issued in your company’s name.</p> <p><b>Put certificate data in your product.</b> Monitoring tools, security scanners and compliance platforms show certificate history to their own users under their own brand, on any paid plan.</p> <p><b>Detect certificates you did not request.</b> Certificates you didn’t request show up in the public record as soon as they are issued — a mis-issued or maliciously obtained certificate for your domain is visible here long before it is used against you.</p> </div></div>",
+  "image": null,
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
