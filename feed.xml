@@ -5,410 +5,416 @@
     <link>https://lolsoftware.github.io/4-news</link>
     <description>Personal ad-free news feed with AI-rewritten headlines</description>
     <language>pl</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:25:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:59:48 GMT</lastBuildDate>
     <atom:link href="https://lolsoftware.github.io/4-news/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Pożar na chirurgii w Kołobrzegu. Ewakuowano blisko 40 osób</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d5cf30c5c108</link>
-      <description>Do groźnej sytuacji doszło w nocy z piątku na sobotę w jednym ze szpitali na Pomorzu Zachodnim. Na miejsce wezwano straż pożarną, a sytuacja wymagała pilnej ewakuacji pacjentów i personelu.</description>
-      <pubDate>Sat, 05 Dec 2026 13:47:00 GMT</pubDate>
-      <guid isPermaLink="false">d5cf30c5c108</guid>
-      <source url="https://www.rynekzdrowia.pl/Polska-i-swiat/Pozar-na-chirurgii-w-Kolobrzegu-Ewakuowano-blisko-40-osob,292135,15.html">Rynek Zdrowia</source>
+      <title>US military executes Fort Hood attacker by firing squad</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/b957c5cd42e5</link>
+      <description>The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.</description>
+      <pubDate>Sat, 05 Dec 2026 21:48:29 GMT</pubDate>
+      <guid isPermaLink="false">b957c5cd42e5</guid>
+      <source url="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
     </item>
     <item>
-      <title>Popularny steryd na celowniku Inspekcji. Lek wstrzymany w całej Polsce</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/83de6a484761</link>
-      <description>Główny Inspektor Farmaceutyczny wstrzymał obrót lekiem zawierającym syntetyczny glikokortykosteroid o działaniu przeciwzapalnym i immunosupresyjnym. Preparat stosowany jest m.in. w terapii chorób reumatycznych, chorób zapalnych jelit i niektórych nowotworów.</description>
-      <pubDate>Sat, 05 Dec 2026 13:27:00 GMT</pubDate>
-      <guid isPermaLink="false">83de6a484761</guid>
-      <source url="https://www.rynekzdrowia.pl/Farmacja/Popularny-steryd-na-celowniku-Inspekcji-Lek-wstrzymany-w-calej-Polsce,292136,6.html">Rynek Zdrowia</source>
+      <title>Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/371bac428f27</link>
+      <description>Compare LLMs running a real RPG game master engine and fantasy adventures across storytelling, combat, spellcasting, 5E rules, and knowing when to say no.</description>
+      <pubDate>Sat, 05 Dec 2026 21:38:56 GMT</pubDate>
+      <guid isPermaLink="false">371bac428f27</guid>
+      <source url="https://d20bench.com/">Hacker News</source>
     </item>
     <item>
-      <title>Od ostatniej minęło 14 tygodni. Kiedy najbliższa niedziela handlowa?</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/c47eed21ed4a</link>
-      <description>W najbliższą niedzielę, 6 grudnia, sklepy będą otwarte. To pierwsza z trzech niedziel handlowych zaplanowanych na ten miesiąc. Kolejne dwie przypadną 13 oraz 20 grudnia.</description>
-      <pubDate>Sat, 05 Dec 2026 13:17:33 GMT</pubDate>
-      <guid isPermaLink="false">c47eed21ed4a</guid>
-      <source url="https://tvn24.pl/biznes/pieniadze/niedziela-handlowa-czy-6-grudnia-2026-roku-sklepy-sa-otwarte-st9373999?source=rss">TVN24</source>
+      <title>RSS Still Works</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/8eddceffee2a</link>
+      <description>A living directory of RSS readers, feed generators, monitoring tools, directories, and standards.</description>
+      <pubDate>Sat, 05 Dec 2026 21:37:19 GMT</pubDate>
+      <guid isPermaLink="false">8eddceffee2a</guid>
+      <source url="https://toolbox.rss.here.now/">Hacker News</source>
     </item>
     <item>
-      <title>Pan Jerzy nie żyje, &quot;pogrzeb organizuje prezydent&quot;</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/292e6f259322</link>
-      <description>Nie żyje pan Jerzy z Gdańska, którego kawalerka stała się jednym z elementów ubiegłorocznej kampanii prezydenckiej. Prezydent Karol Nawrocki organizuje pogrzeb z własnych środków. Potwierdził to Rafał Leśkiewicz, rzecznik prasowy prezydenta.</description>
-      <pubDate>Sat, 05 Dec 2026 13:15:07 GMT</pubDate>
-      <guid isPermaLink="false">292e6f259322</guid>
-      <source url="https://tvn24.pl/trojmiasto/gdansk-pan-jerzy-nie-zyje-pogrzeb-organizuje-prezydent-st9373808?source=rss">TVN24</source>
+      <title>Royal Society Publishing Photography Competition Finalists 2026</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/283d92ce4758</link>
+      <description>2026 finalists for the Royal Society Publishing Photography Competition.</description>
+      <pubDate>Sat, 05 Dec 2026 21:37:08 GMT</pubDate>
+      <guid isPermaLink="false">283d92ce4758</guid>
+      <source url="https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/">Hacker News</source>
     </item>
     <item>
-      <title>EmuStudio 0.50 – write and debug code on vintage computers</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/08f6581f6cd5</link>
-      <description>Write, run, and debug programs on vintage and teaching computers with emuStudio. Run an Intel 8080 Hello world! program on a MITS Altair 8800.</description>
-      <pubDate>Sat, 05 Dec 2026 13:07:21 GMT</pubDate>
-      <guid isPermaLink="false">08f6581f6cd5</guid>
-      <source url="https://www.emustudio.net/">Hacker News</source>
+      <title>Brytyjski minister obrony: Polska ma słuszność</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/a51f6887e80e</link>
+      <description>Wes Streeting, brytyjski minister obrony, popiera polskie stanowisko w sprawie ochrony przestrzeni powietrznej NATO przy granicy z Ukrainą. W wywiadzie dla dziennika „i” nie wykluczył nawet zestrzeliwania rosyjskich dronów i rakiet nad Ukrainą, jeśli zagrażałyby one terytorium Sojuszu.</description>
+      <pubDate>Sat, 05 Dec 2026 21:36:00 GMT</pubDate>
+      <guid isPermaLink="false">a51f6887e80e</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-brytyjski-minister-obrony-polska-ma-slusznosc,nIdn,1029149">RMF24</source>
     </item>
     <item>
-      <title>MI6 chief accuses Russia of sabotage, assassinations and cyber attacks</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/bcf32a5250a5</link>
-      <description>In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a &quot;world of unpeace&quot; that is &quot;complex, contested&quot; and &quot;on an escalatory path&quot;.</description>
-      <pubDate>Sat, 05 Dec 2026 12:57:42 GMT</pubDate>
-      <guid isPermaLink="false">bcf32a5250a5</guid>
-      <source url="https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+      <title>Want to test a nice Calendar for iOS en macOS? DailyCal</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/be339843cf61</link>
+      <description>Available on iOS</description>
+      <pubDate>Sat, 05 Dec 2026 21:35:39 GMT</pubDate>
+      <guid isPermaLink="false">be339843cf61</guid>
+      <source url="https://testflight.apple.com/join/ftKEMP6Q">Hacker News</source>
     </item>
     <item>
-      <title>Lód spadł z ciężarówki na auto. Nagranie</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d9a2015858ae</link>
-      <description>Na rumuńskich drogach zrobiło się ślisko, co przyczyniło się do wielu wypadków. Niektóre z nich zakończyły się śmiertelnie, a w innych było od krok od tragedii - na przykład wtedy, gdy lód spadł z ciężarówki na samochód osobowy. Na jednej z rzek utworzył się zator lodowy, który monitorują strażacy.</description>
-      <pubDate>Sat, 05 Dec 2026 12:55:47 GMT</pubDate>
-      <guid isPermaLink="false">d9a2015858ae</guid>
-      <source url="https://tvn24.pl/tvnmeteo/swiat/rumunia-lod-spadl-z-ciezarowki-na-auto-nagranie-st9373710?source=rss">TVN24</source>
+      <title>I&apos;m Archiving the GTK Bindings</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/9a6d7dc1481e</link>
+      <description>Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601
+Comments URL: https://news.ycombinator.com/item?id=50777899
+Points: 11
+# Comments: 1</description>
+      <pubDate>Sat, 05 Dec 2026 21:14:57 GMT</pubDate>
+      <guid isPermaLink="false">9a6d7dc1481e</guid>
+      <source url="https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601">Hacker News</source>
     </item>
     <item>
-      <title>Ważna zmiana w ZUS od 6 grudnia. Pracodawca nie będzie już pośrednikiem</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/c766152b7f01</link>
-      <description>Od 6 grudnia osoby ubezpieczone będą mogły samodzielnie zgłaszać Zakładowi Ubezpieczeń Społecznych zmianę danych adresowych i kontaktowych. Zrobią to przez portal eZUS, bez pośrednictwa pracodawcy. Zaktualizowane informacje zostaną automatycznie przekazane płatnikowi składek.</description>
-      <pubDate>Sat, 05 Dec 2026 12:55:30 GMT</pubDate>
-      <guid isPermaLink="false">c766152b7f01</guid>
-      <source url="https://tvn24.pl/biznes/z-kraju/zus-zmienia-zasady-od-6-grudnia-pracownik-sam-zglosi-adres-i-dane-kontaktowe-st9373486?source=rss">TVN24</source>
+      <title>Science Fiction for People Who Hate Science Fiction</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/cee7da333be5</link>
+      <description>Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/
+Comments URL: https://news.ycombinator.com/item?id=50777858
+Points: 12
+# Comments: 6</description>
+      <pubDate>Sat, 05 Dec 2026 21:10:19 GMT</pubDate>
+      <guid isPermaLink="false">cee7da333be5</guid>
+      <source url="https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/">Hacker News</source>
     </item>
     <item>
-      <title>&quot;To dla nas wielkie wydarzenie&quot;. Po 17 latach do Poddębic zawitał pociąg pasażerski</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/aafe3eb8524d</link>
-      <description>Sobota jest wielkim dniem dla mieszkańców Poddębic w województwie łódzkim - na stację wjechał dziś pociąg specjalny Łódzkiej Kolei Aglomeracyjnej. To zapowiedź powrotu regularnych przejazdów pasażerskich na linii, która nie była obsługiwana przez 17 lat.</description>
-      <pubDate>Sat, 05 Dec 2026 12:55:00 GMT</pubDate>
-      <guid isPermaLink="false">aafe3eb8524d</guid>
-      <source url="https://www.rmf24.pl/regiony/lodz/news-to-dla-nas-wielkie-wydarzenie-po-17-latach-do-poddebic-zawit,nIdn,1029122">RMF24</source>
+      <title>Osiem zakazów w aptekach. Przepisy właśnie weszły w życie</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/25b945a446ba</link>
+      <description>Nowelizacja ustawy Prawo farmaceutyczne wprowadziła szereg zmian dotyczących aptek. Po ponad 14 latach apteki i punkty apteczne odzyskują prawo do prowadzenia działań reklamowych i otwartego informowania o swojej ofercie. Jednocześnie wprowadzono szereg zastrzeżeń w tym zakresie.</description>
+      <pubDate>Sat, 05 Dec 2026 21:00:00 GMT</pubDate>
+      <guid isPermaLink="false">25b945a446ba</guid>
+      <source url="https://www.rynekzdrowia.pl/Farmacja/Osiem-zakazow-w-aptekach-Przepisy-wlasnie-weszly-w-zycie,292046,6.html">Rynek Zdrowia</source>
     </item>
     <item>
-      <title>Man Utd fans try to stop team leaving training ground</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/7ff7108271b4</link>
-      <description>A group of Manchester United fans are at the club&apos;s Carrington training ground and plan to block the team&apos;s departure for Saturday&apos;s Premier League match at Old Trafford.</description>
-      <pubDate>Sat, 05 Dec 2026 12:54:09 GMT</pubDate>
-      <guid isPermaLink="false">7ff7108271b4</guid>
-      <source url="https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+      <title>OpenAI and Anthropic say their discovery prompted US encryption warning</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/96345447d4b1</link>
+      <description>The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.</description>
+      <pubDate>Sat, 05 Dec 2026 20:56:26 GMT</pubDate>
+      <guid isPermaLink="false">96345447d4b1</guid>
+      <source url="https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
     </item>
     <item>
-      <title>Nocny pożar w szpitalu w Kołobrzegu. Część osób ewakuowano</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/5a4eee4a5745</link>
-      <description>Na oddziale chirurgii Szpitala Regionalnego w Kołobrzegu wybuchł w nocy z piątku na sobotę pożar. Nikt nie został poszkodowany. Ewakuowano ok. 40 osób.</description>
-      <pubDate>Sat, 05 Dec 2026 12:52:00 GMT</pubDate>
-      <guid isPermaLink="false">5a4eee4a5745</guid>
-      <source url="https://www.rmf24.pl/regiony/szczecin/news-nocny-pozar-w-szpitalu-w-kolobrzegu-czesc-osob-ewakuowano,nIdn,1029121">RMF24</source>
+      <title>Luigi Mangione&apos;s lawyers ask for 25-year maximum sentence</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/2e96244ecf15</link>
+      <description>Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.</description>
+      <pubDate>Sat, 05 Dec 2026 20:46:13 GMT</pubDate>
+      <guid isPermaLink="false">2e96244ecf15</guid>
+      <source url="https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&amp;at_campaign=rss">BBC</source>
     </item>
     <item>
-      <title>Decyzja Sądu Najwyższego w sprawie egzekucji Nidala Hasana. Dziś ma zostać rozstrzelany</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/186e4a382b85</link>
-      <description>Sąd Najwyższy USA w piątek odmówił wstrzymania egzekucji przez rozstrzelanie Nidala Hasana. Były major amerykańskiej armii ma zostać rozstrzelany w sobotę w bazie, w której zabił 13 osób.</description>
-      <pubDate>Sat, 05 Dec 2026 12:50:10 GMT</pubDate>
-      <guid isPermaLink="false">186e4a382b85</guid>
-      <source url="https://tvn24.pl/swiat/usa-jest-decyzja-o-egzekucji-nidala-hasana-st9373787?source=rss">TVN24</source>
+      <title>Anthropic is not living up to its ideals</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/2e057679f49f</link>
+      <description>Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
+Comments URL: https://news.ycombinator.com/item?id=50777628
+Points: 116
+# Comments: 62</description>
+      <pubDate>Sat, 05 Dec 2026 20:43:01 GMT</pubDate>
+      <guid isPermaLink="false">2e057679f49f</guid>
+      <source url="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals">Hacker News</source>
     </item>
     <item>
-      <title>Are weather forecasts predicting a cold snap next week?</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/7938696e824f</link>
-      <description>Sarah Keith-Lucas looks at whether there&apos;s any cold or snowy weather predicted for the rest of December.</description>
-      <pubDate>Sat, 05 Dec 2026 12:25:29 GMT</pubDate>
-      <guid isPermaLink="false">7938696e824f</guid>
-      <source url="https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+      <title>Nowy obowiązek dla kierowców od 2027 roku. Brak w aucie grozi wysoką karą</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/db3e83ee7ca7</link>
+      <description>Ministerstwo Infrastruktury planuje wprowadzić nowe wymagania dotyczące obowiązkowego wyposażenia samochodów osobowych w Polsce. Zmiany mają dotyczyć aut, które zostaną po raz pierwszy zarejestrowane od 1 kwietnia 2027 roku. Kierowcy, którzy nie będą posiadać wymaganego wyposażenia, mogą otrzymać mandat.</description>
+      <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
+      <guid isPermaLink="false">db3e83ee7ca7</guid>
+      <source url="https://www.rynekzdrowia.pl/Prawo/Nowy-obowiazek-dla-kierowcow-od-2027-roku-Brak-w-aucie-grozi-wysoka-kara,292067,2.html">Rynek Zdrowia</source>
     </item>
     <item>
-      <title>Zderzenie autobusu z samochodem. Pierwsza na miejscu była Żandarmeria Wojskowa</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/52f39312ecb1</link>
-      <description>W sobotę około południa w okolicy Żwirki i Wigury w Warszawie doszło do zderzenia autobusu miejskiego z samochodem osobowym. Nie ma osób poszkodowanych.</description>
-      <pubDate>Sat, 05 Dec 2026 12:17:15 GMT</pubDate>
-      <guid isPermaLink="false">52f39312ecb1</guid>
-      <source url="https://tvn24.pl/tvnwarszawa/ochota/warszawa-zderzenie-autobusu-miejskiego-z-osobowka-st9373718?source=rss">TVN24</source>
+      <title>RCB ostrzegło o zagrożeniu atakiem z powietrza. Alert odwołany</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/a163dbe33300</link>
+      <description>W sobotę wieczorem część województwa lubelskiego otrzymała alert RCB z poleceniem poszukania bezpiecznego schronienia w związku z zagrożeniem atakiem z powietrza. Alert odwołano po kilkudziesięciu minutach. Jak przekazało wojsko, polska przestrzeń powietrzna nie została naruszona.</description>
+      <pubDate>Sat, 05 Dec 2026 20:29:30 GMT</pubDate>
+      <guid isPermaLink="false">a163dbe33300</guid>
+      <source url="https://tvn24.pl/polska/rcb-ostrzeglo-o-zagrozeniu-atakiem-z-powietrza-st9374258?source=rss">TVN24</source>
     </item>
     <item>
-      <title>Taki trening pobudza nerw błędny. Naukowcy odkryli zaskakujący mechanizm</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/800ce11b1c56</link>
-      <description>Regularne ćwiczenia mogą przynosić korzyści nie tylko mięśniom i sercu, ale także mózgowi. Brytyjscy naukowcy odkryli, że intensywny wysiłek zwiększa aktywność neuronów nerwu błędnego, który odpowiada za komunikację między mózgiem a najważniejszymi narządami.</description>
-      <pubDate>Sat, 05 Dec 2026 12:17:00 GMT</pubDate>
-      <guid isPermaLink="false">800ce11b1c56</guid>
-      <source url="https://www.rynekzdrowia.pl/Nauka/Taki-trening-pobudza-nerw-bledny-Naukowcy-odkryli-zaskakujacy-mechanizm,292133,9.html">Rynek Zdrowia</source>
+      <title>Lech Wałęsa upamiętniony instalacją świetlną w Sztokholmie</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/77cbb73c3e21</link>
+      <description>W sztokholmskim parku Kungsträdgården uruchomiono w sobotę interaktywną instalację świetlną „Bariera”. Projekt powstał w ramach wydarzenia Nobel Week Lights i nawiązuje do Lecha Wałęsy, laureata Pokojowej Nagrody Nobla z 1983 roku, oraz ruchu Solidarność.</description>
+      <pubDate>Sat, 05 Dec 2026 20:29:00 GMT</pubDate>
+      <guid isPermaLink="false">77cbb73c3e21</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-lech-walesa-upamietniony-instalacja-swietlna-w-sztokholmie,nIdn,1029148">RMF24</source>
     </item>
     <item>
-      <title>Tańsze leki i koniec braków w aptekach? Bruksela rozpoczęła farmaceutyczną rewolucję</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/aa5bf3d6ca1a</link>
-      <description>Tańsze leki, mniej braków w aptekach i nowe antybiotyki – to główne cele reformy unijnego prawa farmaceutycznego. Bruksela chce zmienić rynek leków w UE, ułatwić pacjentom dostęp do leków i obniżyć ich ceny. Chce także wzmocnić europejskie firmy farmaceutyczne.</description>
-      <pubDate>Sat, 05 Dec 2026 12:15:00 GMT</pubDate>
-      <guid isPermaLink="false">aa5bf3d6ca1a</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-tansze-leki-i-koniec-brakow-w-aptekach-bruksela-rozpoczela-f,nIdn,1029014">RMF24</source>
+      <title>US official: China tested a new kind of space weapon nobody else has</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/f26e82e70007</link>
+      <description>China appears to have done something the United States has not done.&quot;</description>
+      <pubDate>Sat, 05 Dec 2026 20:24:32 GMT</pubDate>
+      <guid isPermaLink="false">f26e82e70007</guid>
+      <source url="https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/">Ars Technica</source>
     </item>
     <item>
-      <title>Nie żyje Charles O&apos;Rear, autor najczęściej oglądanego zdjęcia w historii</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/a39aa784fae7</link>
-      <description>W wieku 84 lat zmarł fotograf Charles O&apos;Rear, autor prawdopodobnie najczęściej oglądanego zdjęcia w historii. Chodzi o słynny kadr przedstawiający zielone wzgórza, błękitne niebo i delikatne białe chmury. Fotografia zatytułowana „Bliss” stała się domyślną tapetą systemu Windows XP. Jaka jest historia jej powstania?</description>
-      <pubDate>Sat, 05 Dec 2026 12:13:00 GMT</pubDate>
-      <guid isPermaLink="false">a39aa784fae7</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-nie-zyje-charles-orear-autor-najczesciej-ogladanego-zdjecia-,nIdn,1029118">RMF24</source>
+      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/30dcb36e482c</link>
+      <description>OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 GMT</pubDate>
+      <guid isPermaLink="false">30dcb36e482c</guid>
+      <source url="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/">TechCrunch</source>
     </item>
     <item>
-      <title>Wandal w kominiarce uszkadza auta. Policyjna obława w Lublinie</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/ec84425098ca</link>
-      <description>W Lublinie trwa policyjna obława na zamaskowanego mężczyznę, który wybija szyby w samochodach w dzielnicy Węglin Południowy. Informację o tej sytuacji dostaliśmy na Gorącą Linię RMF FM.</description>
-      <pubDate>Sat, 05 Dec 2026 12:01:00 GMT</pubDate>
-      <guid isPermaLink="false">ec84425098ca</guid>
-      <source url="https://www.rmf24.pl/regiony/lublin/news-wandal-w-kominiarce-uszkadza-auta-policyjna-oblawa-w-lublini,nIdn,1029119">RMF24</source>
+      <title>Dwie osoby, pies i szalejąca powódź. Dramatyczne nagranie</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/90f474fdd2d0</link>
+      <description>Dwie osoby wraz z psem wyciągnęła straż pożarna z auta, które utknęło wśród wezbranych wód w amerykańskim stanie Arizona. Dramatyczną akcję ratunkową można zobaczyć na nagraniu.</description>
+      <pubDate>Sat, 05 Dec 2026 20:22:10 GMT</pubDate>
+      <guid isPermaLink="false">90f474fdd2d0</guid>
+      <source url="https://tvn24.pl/tvnmeteo/swiat/usa-dwie-osoby-pies-i-szalejaca-powodz-dramatyczne-nagranie-st9374227?source=rss">TVN24</source>
     </item>
     <item>
-      <title>Miliony na kontach samorządów medycznych. Komu mają służyć składki od medyków?</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/46afa1cfbb15</link>
-      <description>Obowiązkowe składki, wielomilionowe rezerwy i kosztowne zagraniczne wyjazdy. Wokół finansów samorządów zawodów medycznych pojawia się wiele pytań. Ile rzeczywiście powinno kosztować funkcjonowanie izb? Jaka część składek wraca do ich członków i jaki wpływ mają oni na wydatkowanie zgromadzonych pieniędzy? O politykę finansową, zasadność utrzymywania ponad 29 mln zł w środkach pieniężnych i rezerwie budżetowej oraz możliwość obniżenia składek zapytaliśmy Śląską Izbę Lekarską.</description>
-      <pubDate>Sat, 05 Dec 2026 12:01:00 GMT</pubDate>
-      <guid isPermaLink="false">46afa1cfbb15</guid>
-      <source url="https://www.rynekzdrowia.pl/Finanse-i-zarzadzanie/Miliony-na-kontach-samorzadow-medycznych-Komu-maja-sluzyc-skladki-od-medykow,291866,1.html">Rynek Zdrowia</source>
+      <title>Recenzja Logitech G PRO X3 Superstrike. Najlepsza mysz gamingowa Logitecha stała się jeszcze lepsza</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/7481716bdfc5</link>
+      <description>Logitech G PRO X3 Superstrike to najnowsza mysz z indukcyjnymi przyciskami, w których kliknięcie &quot;odtwarza&quot; haptyka. Rewolucji względem poprzednika nie ma, ale niemal każda zmiana coś poprawia. Czy to wystarczy, by skłonić do przesiadki z modelu X2?</description>
+      <pubDate>Sat, 05 Dec 2026 20:20:58 GMT</pubDate>
+      <guid isPermaLink="false">7481716bdfc5</guid>
+      <source url="https://antyweb.pl/recenzja-logitech-g-pro-x3-superstrike-najlepsza-mysz-gamingowa-logitecha-stala-sie-jeszcze-lepsza">Antyweb</source>
     </item>
     <item>
-      <title>TikTok pushed looksmaxxing, self-harm videos to fake teen accounts</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/202fd79d315e</link>
-      <description>Researchers say one in four recommended videos violated TikTok&apos;s own safety policies.</description>
-      <pubDate>Sat, 05 Dec 2026 12:00:40 GMT</pubDate>
-      <guid isPermaLink="false">202fd79d315e</guid>
-      <source url="https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/">Ars Technica</source>
+      <title>Jacek Karnowski: to już zostawiam kolegom z PSL-u do oceny</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/a29a4952d541</link>
+      <description>Jak widzimy Kaczyńskiego, który zaczyna mówić, że może trzeba wyjść z Unii, i nie traktuje Unii jako systemu wartości, to może rzeczywiście też ten Kaczyński powinien być za murem sanitarnym - mówił w &quot;Faktach po Faktach&quot; poseł KO i wiceminister funduszy i polityki regionalnej Jacek Karnowski. Komentował też spotkanie Władysława Kosiniaka-Kamysza ze Sławomirem Mentzenem oraz aferę Pegasusa.</description>
+      <pubDate>Sat, 05 Dec 2026 20:20:12 GMT</pubDate>
+      <guid isPermaLink="false">a29a4952d541</guid>
+      <source url="https://tvn24.pl/polska/jacek-karnowski-o-spotkaniu-psl-i-konfederacji-to-juz-zostawiam-kolegom-z-psl-u-do-oceny-st9374219?source=rss">TVN24</source>
     </item>
     <item>
-      <title>Tak mógłby wyglądać iPhone Neo. Pora go zrealizować</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d7d4628105b7</link>
-      <description>Ponad dekadę temu, we wrześniu 2013 roku, Apple zaprezentowało iPhone’a 5C, kolorowy, plastikowy smartfon, który miał być bardziej przystępną cenowo alternatywą dla flagowego modelu 5S.</description>
-      <pubDate>Sat, 05 Dec 2026 12:00:28 GMT</pubDate>
-      <guid isPermaLink="false">d7d4628105b7</guid>
-      <source url="https://antyweb.pl/tak-moglby-wygladac-iphone-neo-pora-go-zrealizowac">Antyweb</source>
+      <title>Rosyjski atak powietrzny na Ukrainę. Rozesłano alert RCB</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/0233af7b6668</link>
+      <description>Rządowe Centrum Bezpieczeństwa rozesłało pilny alert do mieszkańców woj. lubelskiego. Powodem jest rosyjski atak powietrzny na Ukrainie. Polska podniosła gotowość systemu obrony powietrznej, a sytuacja jest na bieżąco monitorowana przez służby.</description>
+      <pubDate>Sat, 05 Dec 2026 20:17:00 GMT</pubDate>
+      <guid isPermaLink="false">0233af7b6668</guid>
+      <source url="https://www.rmf24.pl/fakty/polska/news-rosyjski-atak-powietrzny-na-ukraine-rozeslano-alert-rcb,nIdn,1029147">RMF24</source>
     </item>
     <item>
-      <title>Modern ThinkPads suck and I feel like a loser for buying new X1</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/2d92eb473a86</link>
-      <description>Article URL: https://www.reddit.com/r/thinkpad/s/NPoyFragud
-Comments URL: https://news.ycombinator.com/item?id=50772629
-Points: 20
-# Comments: 14</description>
-      <pubDate>Sat, 05 Dec 2026 11:57:53 GMT</pubDate>
-      <guid isPermaLink="false">2d92eb473a86</guid>
-      <source url="https://www.reddit.com/r/thinkpad/s/NPoyFragud">Hacker News</source>
+      <title>Nowość w centralnej e-rejestracji. Pacjenci zyskują nową możliwość przy zapisach</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/902520ca52ba</link>
+      <description>Obsługa szczepień przeciw COVID-19 została włączona do centralnej e-rejestracji. Placówki realizujące takie świadczenia mogą już przygotowywać system do przyjmowania zapisów pacjentów. Cały proces odbywa się za pośrednictwem bezpłatnej aplikacji Gabinet.gov.pl i obejmuje kilka etapów.</description>
+      <pubDate>Sat, 05 Dec 2026 20:00:00 GMT</pubDate>
+      <guid isPermaLink="false">902520ca52ba</guid>
+      <source url="https://www.rynekzdrowia.pl/E-zdrowie/Nowosc-w-centralnej-e-rejestracji-Pacjenci-zyskuja-nowa-mozliwosc-przy-zapisach,292059,7.html">Rynek Zdrowia</source>
     </item>
     <item>
-      <title>Five killed and foreign hostages seized in militant attack on Pakistan mine</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/29736c0cc5db</link>
-      <description>Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.</description>
-      <pubDate>Sat, 05 Dec 2026 11:46:11 GMT</pubDate>
-      <guid isPermaLink="false">29736c0cc5db</guid>
-      <source url="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+      <title>Kara śmierci wykonana. Sprawca masakry w Fort Hood rozstrzelany przez pluton egzekucyjny</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/bb9625d04d7b</link>
+      <description>W sobotę w bazie Fort Hood w Teksasie wykonano wyrok śmierci na Nidalu Hasanie – sprawcy masakry z 2009 roku, w której zginęło 13 osób. Była to pierwsza egzekucja przez pluton egzekucyjny w armii USA od czasów II wojny światowej.</description>
+      <pubDate>Sat, 05 Dec 2026 19:55:00 GMT</pubDate>
+      <guid isPermaLink="false">bb9625d04d7b</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-kara-smierci-wykonana-sprawca-masakry-w-fort-hood-rozstrzela,nIdn,1029146">RMF24</source>
     </item>
     <item>
-      <title>Roboty wkraczają do szpitali. „Uwalniają ręce do pracy”</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/5030d0f0afbc</link>
-      <description>Wykorzystanie robotów do wykonywania usług okołomedycznych w szpitalach staje się odpowiedzią na niedobór personelu, pozwalając na przesunięcia pracowników do bardziej złożonych zdań. Są już pierwsze polskie szpitale, w które wykorzystują roboty do utrzymania czystości, ale potencjał tych maszyn jest dużo większy.</description>
-      <pubDate>Sat, 05 Dec 2026 11:45:00 GMT</pubDate>
-      <guid isPermaLink="false">5030d0f0afbc</guid>
-      <source url="https://www.rynekzdrowia.pl/Inwestycje/Roboty-wkraczaja-do-szpitali-Uwalniaja-rece-do-pracy,291857,3.html">Rynek Zdrowia</source>
+      <title>Francuzki nie miały litości. Polki rozbite na inaugurację mistrzostw Europy</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/d6b0e8e56d58</link>
+      <description>To nie był wymarzony początek mistrzostw Europy dla polskich piłkarek ręcznych. Biało-Czerwone przegrały w katowickim Spodku z faworyzowaną Francją aż 17:30. Mimo gorącego dopingu z trybun i walki do końca, podopieczne Arne Senstada musiały uznać wyższość wicemistrzyń olimpijskich.</description>
+      <pubDate>Sat, 05 Dec 2026 19:31:00 GMT</pubDate>
+      <guid isPermaLink="false">d6b0e8e56d58</guid>
+      <source url="https://www.rmf24.pl/fakty/sport/news-francuzki-nie-mialy-litosci-polki-rozbite-na-inauguracje-mis,nIdn,1029145">RMF24</source>
     </item>
     <item>
-      <title>Nie żyje Jerzy Antkowiak. Projektant mody miał 91 lat</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/c1a19d2670c8</link>
-      <description>W wieku 91 lat zmarł Jerzy Antkowiak, projektant mody i współtwórca Mody Polskiej. Ministra kultury Marta Cienkowska napisała, że Antkowiak był &quot;jednym z najwybitniejszych&quot; w swoim fachu.</description>
-      <pubDate>Sat, 05 Dec 2026 11:43:40 GMT</pubDate>
-      <guid isPermaLink="false">c1a19d2670c8</guid>
-      <source url="https://tvn24.pl/polska/nie-zyje-jerzy-antkowiak-projektant-mody-mial-91-lat-st9373673?source=rss">TVN24</source>
+      <title>Kara śmierci na Nidalu Hasanie wykonana</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/88094849cf90</link>
+      <description>Pluton egzekucyjny rozstrzelał w sobotę Nidala Hasana, który został skazany na tę karę za masakrę w Fort Hood w 2009 roku - poinformował rzecznik armii USA. To pierwszy raz od 65 lat, kiedy armia USA uśmierciła w ten sposób swojego żołnierza.</description>
+      <pubDate>Sat, 05 Dec 2026 19:30:58 GMT</pubDate>
+      <guid isPermaLink="false">88094849cf90</guid>
+      <source url="https://tvn24.pl/swiat/usa-nidal-hasan-rozstrzelany-st9374222?source=rss">TVN24</source>
     </item>
     <item>
-      <title>Opady marznące i oblodzenie. Ostrzeżenia IMGW w 12 województwach</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/dffd25bed0bf</link>
-      <description>Synoptycy Instytutu Meteorologii i Gospodarki Wodnej wydali ostrzeżenia przed niebezpieczną pogodą. W wielu rejonach Polski może spaść marznący deszcz powodujący gołoledź. Ślisko ma być również w kolejnych dniach. Sprawdź, gdzie trzeba mieć się na baczności.</description>
-      <pubDate>Sat, 05 Dec 2026 11:31:59 GMT</pubDate>
-      <guid isPermaLink="false">dffd25bed0bf</guid>
-      <source url="https://tvn24.pl/tvnmeteo/prognoza/opady-marznace-i-oblodzenie-ostrzezenia-imgw-w-12-wojewodztwach-st9373560?source=rss">TVN24</source>
+      <title>The need for at least a third mobile OS option</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/e78807b56970</link>
+      <description>Recently I started exploring and building things for Ubunbu Touch, and I intend to test a couple other mobile systems in the upcoming months.</description>
+      <pubDate>Sat, 05 Dec 2026 19:30:07 GMT</pubDate>
+      <guid isPermaLink="false">e78807b56970</guid>
+      <source url="https://blog.ovalerio.net/archives/3359">Hacker News</source>
     </item>
     <item>
-      <title>Miała 22 lata i usłyszała, że jest &quot;za stara&quot;. Nie posłuchała</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/473c4dd323eb</link>
-      <description>Tenis to nie tylko finały, zwycięstwa i duże pieniądze. - Zdarzało się, że za turniej zarobiłam 19 dolarów - mówi TVN24+ Katarzyna Kawa. To czołowa polska zawodniczka, która na własnej skórze przekonała się, jak niewdzięczna bywa to gra.</description>
-      <pubDate>Sat, 05 Dec 2026 11:30:16 GMT</pubDate>
-      <guid isPermaLink="false">473c4dd323eb</guid>
-      <source url="https://tvn24.pl/polska/katarzyna-kawa-o-cenie-gry-w-tenisa-i-zarobkach-mialam-22-lata-i-juz-slyszalam-ze-jestem-za-stara-st9367608?source=rss">TVN24</source>
+      <title>1401 zł wolne od potrąceń. Zmiana w sprawie emerytur i rent coraz bliżej</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/1b14706bcfb0</link>
+      <description>Komornik musi pozostawić określoną kwotę dłużnikowi, ale jak zauważają posłanki w przypadku emerytury kwota ta jest znacznie niższa, niż w przypadku osób pracujących na etacie.  - Szczególną uwagę należy zwrócić na sytuację seniorów, których zadłużenie powstało wskutek oszustwa, wyłudzenia, kradzieży tożsamości lub nieuczciwych praktyk rynkowych – czytamy w interpelacji.</description>
+      <pubDate>Sat, 05 Dec 2026 19:30:00 GMT</pubDate>
+      <guid isPermaLink="false">1b14706bcfb0</guid>
+      <source url="https://www.rynekzdrowia.pl/Prawo/1401-zl-wolne-od-potracen-Zmiana-w-sprawie-emerytur-i-rent-coraz-blizej,292073,2.html">Rynek Zdrowia</source>
     </item>
     <item>
-      <title>Zjechał na pobocze i uderzył w drzewo. Dwie osoby  trafiły do szpitala</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/4d38ca404478</link>
-      <description>W sobotę w godzinach porannych w miejscowości Lipniki (Mazowieckie) kierujący samochodem osobowym zjechał na pobocze i uderzył w drzewo. Dwie osoby zostały ranne, trafiły do szpitala.</description>
-      <pubDate>Sat, 05 Dec 2026 11:29:26 GMT</pubDate>
-      <guid isPermaLink="false">4d38ca404478</guid>
-      <source url="https://tvn24.pl/tvnwarszawa/okolice/ostroleka-wypadek-na-luku-drogi-dwie-osoby-ranne-st9373649?source=rss">TVN24</source>
+      <title>Radar opadów. Gdzie będzie ślisko? Widać to na mapach</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/b86a721b3a35</link>
+      <description>Noc z soboty na niedzielę przyniesie w części Polski niebezpieczne warunki na drogach, związane z opadami marznącego deszczu. Sprawdź na mapach, gdzie można spodziewać się gołoledzi.</description>
+      <pubDate>Sat, 05 Dec 2026 19:19:34 GMT</pubDate>
+      <guid isPermaLink="false">b86a721b3a35</guid>
+      <source url="https://tvn24.pl/tvnmeteo/prognoza/radar-opadow-gololedz-w-polsce-gdzie-bedzie-slisko-widac-to-na-mapach-st9374209?source=rss">TVN24</source>
     </item>
     <item>
-      <title>Uciekała środkiem ruchliwej ulicy. Nietypowa interwencja w Krakowie</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/472c76ffbb9b</link>
-      <description>Z niecodzienną interwencją mieli do czynienia w sobotni poranek krakowscy strażnicy miejscy. Po jednym z osiedli biegała świnka wietnamska. Udało się ją odłowić i przekazać w bezpieczne miejsce.</description>
-      <pubDate>Sat, 05 Dec 2026 11:26:46 GMT</pubDate>
-      <guid isPermaLink="false">472c76ffbb9b</guid>
-      <source url="https://tvn24.pl/krakow/krakow-uciekala-srodkiem-ruchliwej-ulicy-nietypowa-interwencja-straznikow-miejskich-st9373629?source=rss">TVN24</source>
+      <title>DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/e8f0a4315c68</link>
+      <description>Dozens of domains using trivially weak DKIM keys</description>
+      <pubDate>Sat, 05 Dec 2026 19:12:56 GMT</pubDate>
+      <guid isPermaLink="false">e8f0a4315c68</guid>
+      <source url="https://dreamstation.systems/personal/dkimdebian.html">Hacker News</source>
     </item>
     <item>
-      <title>&quot;Polska naprawdę jest 10 na 10&quot;. Tusk reaguje na artykuł o Polsce</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/f27c82d309cd</link>
-      <description>Premier Donald Tusk w żartobliwym nagraniu odniósł się do artykułu &quot;Der Spiegel&quot;, w którym niemiecki tygodnik chwali gospodarczą transformację Polski oraz wskazuje na &quot;zacofanie&quot; Niemiec. - Może jest lekka przesada, ale coś w tym jest. Polska naprawdę jest 10 na 10! - stwierdził szef rządu.</description>
-      <pubDate>Sat, 05 Dec 2026 11:24:48 GMT</pubDate>
-      <guid isPermaLink="false">f27c82d309cd</guid>
-      <source url="https://tvn24.pl/biznes/z-kraju/donald-tusk-reaguje-na-artykul-der-spiegel-o-polsce-cos-w-tym-jest-st9373672?source=rss">TVN24</source>
+      <title>Przesunęli termin o rok. Nowe przepisy dotyczące wody wejdą w życie 1 stycznia</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/c39f8ded094b</link>
+      <description>Od 1 stycznia 2027 r. zacznie obowiązywać rozporządzenie Ministra Zdrowia wyznaczające krajowe laboratoria referencyjne do badań jakości wody. Nowe jednostki nie przejmą jednak od razu wszystkich zadań.</description>
+      <pubDate>Sat, 05 Dec 2026 19:00:00 GMT</pubDate>
+      <guid isPermaLink="false">c39f8ded094b</guid>
+      <source url="https://www.rynekzdrowia.pl/Prawo/Przesuneli-termin-o-rok-Nowe-przepisy-dotyczace-wody-wejda-w-zycie-1-stycznia,292019,2.html">Rynek Zdrowia</source>
     </item>
     <item>
-      <title>&quot;Mechanizm jest dokładnie ten sam&quot;. Dziennikarze &quot;Czarno na białym&quot; o finansowaniu kampanii Marcina Kierwińskiego</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/74bb9e8fc827</link>
-      <description>Autorzy cyklu reportaży o finansowaniu kampanii Marcina Kierwińskiego odpowiedzieli w TVN24 na komentarz premiera Donalda Tuska w tej sprawie. Tłumaczyli, że jest to &quot;dokładnie taki sam&quot; mechanizm jak w przypadku krytykowanych przez Kierwińskiego praktyk polityków PiS. Mówili również o członkach zarządów spółek Skarbu Państwa, którzy wpłacali na kampanię obecnego szefa MSWiA.</description>
-      <pubDate>Sat, 05 Dec 2026 11:14:40 GMT</pubDate>
-      <guid isPermaLink="false">74bb9e8fc827</guid>
-      <source url="https://tvn24.pl/polska/mechanizm-jest-dokladnie-ten-sam-dziennikarze-czarno-na-bialym-odpowiadaja-donaldowi-tuskowi-st9373521?source=rss">TVN24</source>
+      <title>Two men die in Channel crossing after girl&apos;s death</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/2cb3827e3c58</link>
+      <description>Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.</description>
+      <pubDate>Sat, 05 Dec 2026 18:59:11 GMT</pubDate>
+      <guid isPermaLink="false">2cb3827e3c58</guid>
+      <source url="https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
     </item>
     <item>
-      <title>Podpisują kontrakty, których nie rozumieją. Rosja rekrutuje w Meksyku</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d9fcfd421b5e</link>
-      <description>Władze Meksyku potwierdziły, że co najmniej 80 obywateli kraju zostało siłą lub podstępem zwerbowanych przez grupy przestępcze powiązane z Rosją do walki przeciwko Ukrainie. Część osób miała uwierzyć w obietnicę łatwego zarobku, inni - według ukraińskich dyplomatów - byli zastraszani i zmuszani do podpisywania niezrozumiałych dla nich rosyjskojęzycznych kontraktów.</description>
-      <pubDate>Sat, 05 Dec 2026 11:10:00 GMT</pubDate>
-      <guid isPermaLink="false">d9fcfd421b5e</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-podpisuja-kontrakty-ktorych-nie-rozumieja-rosja-rekrutuje-w-,nIdn,1029117">RMF24</source>
+      <title>Irlandki za mocne. Przegrywamy baraż o udział w mundialu</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/b6abd8d49691</link>
+      <description>Polskie piłkarki przegrały w sobotę rewanżowy mecz barażowy z Irlandią 0:2. Niestety, to koniec naszych marzeń o udziale w przyszłorocznych mistrzostwach świata w Brazylii.</description>
+      <pubDate>Sat, 05 Dec 2026 18:56:00 GMT</pubDate>
+      <guid isPermaLink="false">b6abd8d49691</guid>
+      <source url="https://www.rmf24.pl/fakty/sport/news-irlandki-za-mocne-przegrywamy-baraz-o-udzial-w-mundialu,nIdn,1029143">RMF24</source>
     </item>
     <item>
-      <title>Mogą ważyć ponad 450 kilogramów, wychodzą na drogi. Ważny apel leśników</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/a56cb8de11e4</link>
-      <description>Zimą łosie z Puszczy Kampinoskiej częściej zmieniają swoje dotychczasowe trasy i pojawiają się w pobliżu lokalnych dróg, a nawet na ulicach okolicznych miejscowości. Pracownicy Kampinoskiego Parku Narodowego apelują do kierowców o szczególną ostrożność, zwłaszcza po zmroku.</description>
-      <pubDate>Sat, 05 Dec 2026 11:00:37 GMT</pubDate>
-      <guid isPermaLink="false">a56cb8de11e4</guid>
-      <source url="https://tvn24.pl/tvnwarszawa/okolice/kampinoski-park-narodowy-ostrzega-prze-losiami-na-drogach-st9373548?source=rss">TVN24</source>
+      <title>Hezbollah says it is launching political movement to defend its existence</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/aca18c82d4e5</link>
+      <description>It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.</description>
+      <pubDate>Sat, 05 Dec 2026 18:55:01 GMT</pubDate>
+      <guid isPermaLink="false">aca18c82d4e5</guid>
+      <source url="https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&amp;at_campaign=rss">BBC</source>
     </item>
     <item>
-      <title>Takiego absurdu na rynku konsol jeszcze nie było. Wystarczy spojrzeć na ceny PS5</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/b4fc433031d1</link>
-      <description>Zakup konsoli kilka lat po jej premierze jeszcze do niedawna był sposobem na zaoszczędzenie pieniędzy, tymczasem PlayStation 5 po sześciu latach obecności na rynku jest znacznie droższe.</description>
-      <pubDate>Sat, 05 Dec 2026 11:00:29 GMT</pubDate>
-      <guid isPermaLink="false">b4fc433031d1</guid>
-      <source url="https://antyweb.pl/takiego-absurdu-na-rynku-konsol-jeszcze-nie-bylo-wystarczy-spojrzec-na-ceny-ps5">Antyweb</source>
+      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/5b5935909a68</link>
+      <description>YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 GMT</pubDate>
+      <guid isPermaLink="false">5b5935909a68</guid>
+      <source url="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/">TechCrunch</source>
     </item>
     <item>
-      <title>Keep AI under human control or risk extinction, Anthropic investor warns</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/bf7e44cba378</link>
-      <description>Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects &quot;human extinction in the next few years&quot;.</description>
-      <pubDate>Sat, 05 Dec 2026 10:59:40 GMT</pubDate>
-      <guid isPermaLink="false">bf7e44cba378</guid>
-      <source url="https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+      <title>Francja zaostrza kurs wobec Rosji. Mniej wiz i większa kontrola dyplomatów</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/28876fb76519</link>
+      <description>Francja ogłasza zdecydowane kroki wobec Rosji – od 2027 roku liczba wiz turystycznych dla Rosjan zostanie zmniejszona o połowę, a rosyjscy dyplomaci będą podlegać surowszym kontrolom podczas przemieszczania się w strefie Schengen. To odpowiedź Paryża na ostatnie incydenty i rosnące napięcia w regionie.</description>
+      <pubDate>Sat, 05 Dec 2026 18:40:00 GMT</pubDate>
+      <guid isPermaLink="false">28876fb76519</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-francja-zaostrza-kurs-wobec-rosji-mniej-wiz-i-wieksza-kontro,nIdn,1029142">RMF24</source>
     </item>
     <item>
-      <title>4-miesięczny chłopiec w ciężkim stanie. Rodzice zatrzymani</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/bc9050adf7c0</link>
-      <description>Na oddziale intensywnej terapii w Centrum Zdrowia Matki Polki w Łodzi przebywa 4-miesięczny chłopiec z poważnymi obrażeniami głowy. Jego rodzice zostali zatrzymani.</description>
-      <pubDate>Sat, 05 Dec 2026 10:51:00 GMT</pubDate>
-      <guid isPermaLink="false">bc9050adf7c0</guid>
-      <source url="https://www.rmf24.pl/regiony/lodz/news-4-miesieczny-chlopiec-w-ciezkim-stanie-rodzice-zatrzymani,nIdn,1029115">RMF24</source>
+      <title>Show HN: Ibex a C++ engine for Polars and standalone DSL</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/8bf7db41037a</link>
+      <description>IbexEngine is an experimental Polars execution engine that runs unchanged Polars lazy queries on Ibex. Benchmarks against Polars streaming on PDS-H and the h2o db-benchmark, coverage, and installation.</description>
+      <pubDate>Sat, 05 Dec 2026 18:37:56 GMT</pubDate>
+      <guid isPermaLink="false">8bf7db41037a</guid>
+      <source url="https://ibexlang.org/polars.html">Hacker News</source>
     </item>
     <item>
-      <title>Tak Amerykanie podgrzewają swoje miasta</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/a2805b4c925b</link>
-      <description>Naukowcy zbadali, które rodzaje działalności człowieka uwalniają najwięcej ciepła w amerykańskich miastach. Wzięli pod uwagę zarówno ciepło uwalniane z budynków, jak i generowane przez pojazdy. Zebrane dane udostępnili wszystkim zainteresowanym.</description>
-      <pubDate>Sat, 05 Dec 2026 10:50:07 GMT</pubDate>
-      <guid isPermaLink="false">a2805b4c925b</guid>
-      <source url="https://tvn24.pl/tvnmeteo/nauka/tak-amerykanie-podgrzewaja-swoje-miasta-zbadano-ktore-rodzaje-dzialalnosci-czlowieka-uwalniaja-najwiecej-ciepla-st9373463?source=rss">TVN24</source>
+      <title>NFZ wprowadza ograniczenia. Chodzi o operacje i zabiegi od 1 stycznia</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/b65ad88ac0ca</link>
+      <description>Od 1 stycznia 2027 r. wybrane operacje ortopedyczne, urologiczne i zabiegi chirurgii kręgosłupa będą wykonywane wyłącznie na oddziałach specjalistycznych. NFZ chce w ten sposób ograniczyć zjawisko tzw. lekarzy walizkowych. Dodatkowo od maja przychodnie POZ obejmą nowe zasady finansowania.</description>
+      <pubDate>Sat, 05 Dec 2026 18:30:00 GMT</pubDate>
+      <guid isPermaLink="false">b65ad88ac0ca</guid>
+      <source url="https://www.rynekzdrowia.pl/Prawo/NFZ-wprowadza-ograniczenia-Chodzi-o-operacje-i-zabiegi-od-1-stycznia,292040,2.html">Rynek Zdrowia</source>
     </item>
     <item>
-      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/0ae80a4bb91a</link>
-      <description>I bought a Telstra 5G Modem 2 on Bazoš. It arrived logged in to a stranger&apos;s Tailscale network as an exit node with access to my LAN, renamed with my surname the day I first asked about it. And that wasn&apos;t the only thing wrong with its firmware.</description>
-      <pubDate>Sat, 05 Dec 2026 10:43:18 GMT</pubDate>
-      <guid isPermaLink="false">0ae80a4bb91a</guid>
-      <source url="https://blog.euhe.eu/posts/second-hand-router-backdoor/">Hacker News</source>
+      <title>Ranking najlepszych restauracji świata. Lokal z Pszczyny na liście wyróżnionych</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/cf1457a1ff03</link>
+      <description>Polska gastronomia umacnia swoją pozycję na międzynarodowej scenie kulinarnej. W najnowszej edycji prestiżowego rankingu La Liste 2027 znalazło się sześć polskich restauracji, docenionych za jakość kuchni, kreatywność i wysoki poziom sztuki kulinarnej. Najwyżej sklasyfikowana została krakowska Bottiglieria 1881, która uzyskała 87,5 punktu na 100 możliwych.</description>
+      <pubDate>Sat, 05 Dec 2026 18:21:00 GMT</pubDate>
+      <guid isPermaLink="false">cf1457a1ff03</guid>
+      <source url="https://www.rmf24.pl/ciekawostki-rmf24/news-ranking-najlepszych-restauracji-swiata-lokal-z-pszczyny-na-l,nIdn,1028690">RMF24</source>
     </item>
     <item>
-      <title>Attention Costs $100k</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/b6aed71105f8</link>
-      <description>How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.</description>
-      <pubDate>Sat, 05 Dec 2026 10:41:53 GMT</pubDate>
-      <guid isPermaLink="false">b6aed71105f8</guid>
-      <source url="https://tornikeo.com/your-attention-costs-100k/">Hacker News</source>
+      <title>Krwawy atak na kopalnię miedzi i złota w Pakistanie. Wśród ofiar obcokrajowcy</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/d41f90977e42</link>
+      <description>Tragiczne wydarzenia w Beludżystanie. W wyniku ataku separatystów na teren jednej z kopalni miedzi i złota zginęło co najmniej osiem osób, w tym trzech obcokrajowców. Do zamachu przyznała się organizacja Front Wyzwolenia Beludżystanu.</description>
+      <pubDate>Sat, 05 Dec 2026 18:10:00 GMT</pubDate>
+      <guid isPermaLink="false">d41f90977e42</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-krwawy-atak-na-kopalnie-miedzi-i-zlota-w-pakistanie-wsrod-of,nIdn,1029141">RMF24</source>
     </item>
     <item>
-      <title>Naukowcy nie mają wątpliwości: upały napędzają otyłość. Każdy 1 st. C więcej to wzrost o 0,5 proc.</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/6d748648d2c8</link>
-      <description>Jeśli obecne tempo ocieplania się klimatu się utrzyma, do 2050 roku odsetek osób z otyłością może wzrosnąć nawet o 2 proc. - ostrzegają naukowcy. Do takich wniosków doszli po analizie danych z ponad 3100 hrabstw w Stanach Zjednoczonych.</description>
-      <pubDate>Sat, 05 Dec 2026 10:33:00 GMT</pubDate>
-      <guid isPermaLink="false">6d748648d2c8</guid>
-      <source url="https://www.rynekzdrowia.pl/Nauka/Naukowcy-nie-maja-watpliwosci-upaly-napedzaja-otylosc-Kazdy-1-st-C-wiecej-to-wzrost-o-0-5-proc,292131,9.html">Rynek Zdrowia</source>
+      <title>Załamanie pogody na Azorach. &quot;To wyglądało jak koniec świata&quot;</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/ddb2b6621fe8</link>
+      <description>Portugalską wyspę Sao Miguel nawiedziło potężne załamanie pogody. Ulewy doprowadziły do powodzi i osuwisk. Żywioł był tak silny, że zmiatał samochody. Kilkanaście osób zostało lekko rannych. - To wyglądało jak koniec świata - mówiła jedna z mieszkanek. Skalę zniszczeń widać na zdjęciach.</description>
+      <pubDate>Sat, 05 Dec 2026 18:05:41 GMT</pubDate>
+      <guid isPermaLink="false">ddb2b6621fe8</guid>
+      <source url="https://tvn24.pl/tvnmeteo/swiat/portugalia-zalamanie-pogody-na-azorach-to-wygladalo-jak-koniec-swiata-zdjecia-st9374158?source=rss">TVN24</source>
     </item>
     <item>
-      <title>Krwawy atak na obóz górników. Nie żyje pięć osób, wśród zakładników są cudzoziemcy</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/15dec042118a</link>
-      <description>Pakistańskie siły bezpieczeństwa prowadzą operację po ataku bojowników na obóz przy kopalni miedzi i złota Reko Diq w prowincji Beludżystan. Dotychczas w starciach zginęło pięć osób, a napastnicy wciąż przetrzymują około 20 zakładników, w tym cudzoziemców.</description>
-      <pubDate>Sat, 05 Dec 2026 10:31:00 GMT</pubDate>
-      <guid isPermaLink="false">15dec042118a</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-krwawy-atak-na-oboz-gornikow-nie-zyje-piec-osob-wsrod-zaklad,nIdn,1029114">RMF24</source>
+      <title>Świąteczne zakupy i zwroty. Kiedy sprzedawca musi oddać pieniądze?</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/f11999069bdf</link>
+      <description>Nie każdy zakup można zwrócić bez podania przyczyny, a popularne przekonanie o 14 dniach na odzyskanie pieniędzy nie dotyczy wszystkich sklepów i produktów. O czym jeszcze warto wiedzieć?</description>
+      <pubDate>Sat, 05 Dec 2026 18:00:29 GMT</pubDate>
+      <guid isPermaLink="false">f11999069bdf</guid>
+      <source url="https://antyweb.pl/swiateczne-zakupy-i-zwroty-kiedy-sprzedawca-musi-oddac-pieniadze">Antyweb</source>
     </item>
     <item>
-      <title>Państwowa Inspekcja Pracy sprawdzi sklepy przed świętami. Kontrolerzy będą mieć termometry</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/99e80883f537</link>
-      <description>Od poniedziałku, 7 grudnia, Państwowa Inspekcja Pracy uruchamia specjalną infolinię do zgłaszania zbyt niskiej temperatury w miejscu pracy. Zapowiada też wzmożone kontrole w sklepach w okresie przedświątecznym.</description>
-      <pubDate>Sat, 05 Dec 2026 10:30:00 GMT</pubDate>
-      <guid isPermaLink="false">99e80883f537</guid>
-      <source url="https://www.rynekzdrowia.pl/Prawo/Panstwowa-Inspekcja-Pracy-sprawdzi-sklepy-przed-swietami-Kontrolerzy-beda-miec-termometry,292122,2.html">Rynek Zdrowia</source>
+      <title>Genotoksyczne nawet w małych ilościach. Naukowcy wskazali 5 na liście</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/d4813cd32c61</link>
+      <description>Zauważyłeś pleśń na jedzeniu? Od razu je wyrzuć. Spożywanie nadpsutej żywności grozi nie tylko zatruciem pokarmowym. Naukowcy ostrzegają przed toksynami pleśniowymi, które uszkadzają DNA.</description>
+      <pubDate>Sat, 05 Dec 2026 18:00:00 GMT</pubDate>
+      <guid isPermaLink="false">d4813cd32c61</guid>
+      <source url="https://www.rynekzdrowia.pl/Badania-i-rozwoj/Genotoksyczne-nawet-w-malych-ilosciach-Naukowcy-wskazali-5-na-liscie,292071,11.html">Rynek Zdrowia</source>
     </item>
     <item>
-      <title>118 mln zł zostanie w NFZ. Sanatoria od 1 stycznia na nowych zasadach</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/01804160d52f</link>
-      <description>Od 2027 roku ma zniknąć współczynnik 1,05 podnoszący rozliczenia o 5 proc. – tak wynika z zarządzenia NFZ dotyczącego leczenia uzdrowiskowego. Fundusz chce też znieść ograniczenia profili leczniczych w uzdrowiskach, co da placówkom większą elastyczność.</description>
-      <pubDate>Sat, 05 Dec 2026 10:30:00 GMT</pubDate>
-      <guid isPermaLink="false">01804160d52f</guid>
-      <source url="https://www.rynekzdrowia.pl/Prawo/118-mln-zl-zostanie-w-NFZ-Sanatoria-od-1-stycznia-na-nowych-zasadach,292012,2.html">Rynek Zdrowia</source>
+      <title>Co zabiło Ludwiga van Beethovena? Nowe fakty z analizy DNA i pukli włosów</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/a8354ace40b9</link>
+      <description>„Aby przynajmniej świat mógł się ze mną pogodzić po mojej śmierci” – pisał zrozpaczony Beethoven, prosząc lekarzy o wyjaśnienie przyczyn swoich cierpień. Dopiero po 200 latach od śmierci jednego z największych kompozytorów nowoczesna technologia pozwoliła zajrzeć w głąb jego organizmu. Badania pukli włosów artysty ujawniły rawdę o chorobach, które niszczyły go od środka.</description>
+      <pubDate>Sat, 05 Dec 2026 17:53:00 GMT</pubDate>
+      <guid isPermaLink="false">a8354ace40b9</guid>
+      <source url="https://www.rmf24.pl/fakty/kultura/news-co-zabilo-ludwiga-van-beethovena-nowe-fakty-z-analizy-dna-i-,nIdn,1028279">RMF24</source>
     </item>
     <item>
-      <title>Nie będzie rutynowych szczepień przeciw HPV, strategia onkologiczna niewykonalna. Do celu brakuje 42 proc.</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/003e076da626</link>
-      <description>Bez dodatkowych działań i interwencji nie będziemy w stanie osiągnąć nawet 60 proc. wyszczepienia przeciwko HPV, które do 2028 r. zakłada Narodowa Strategia Onkologiczna (NSO). Warto wziąć przykład z krajów, gdzie wyszczepialność wynosi 80-90 proc. – mówi prof. Andrzej Nowakowski.</description>
-      <pubDate>Sat, 05 Dec 2026 10:15:00 GMT</pubDate>
-      <guid isPermaLink="false">003e076da626</guid>
-      <source url="https://www.rynekzdrowia.pl/Serwis-Szczepienia/Nie-bedzie-rutynowych-szczepien-przeciw-HPV-strategia-onkologiczna-niewykonalna-Do-celu-brakuje-42-proc,292101,1018.html">Rynek Zdrowia</source>
+      <title>Nearly 10,000 patients reveal what really works for knee arthritis pain</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/e060dedd94ef</link>
+      <description>An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis. Surprisingly, these simple therapies outperformed several high-tech alternatives, offering a potential way to relieve pain and restore mobility without the risks of common anti-inflammatory drugs.</description>
+      <pubDate>Sat, 05 Dec 2026 17:50:11 GMT</pubDate>
+      <guid isPermaLink="false">e060dedd94ef</guid>
+      <source url="https://www.sciencedaily.com/releases/2026/12/261202040559.htm">ScienceDaily</source>
     </item>
     <item>
-      <title>Jerzy Antkowiak nie żyje. Był wybitnym projektantem mody</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/50b0d47a6e9a</link>
-      <description>W wieku 91 lat zmarł Jerzy Antkowiak - jeden z najsłynniejszych polskich projektantów mody. „Będzie nam niezmiernie brakowało Jego wyjątkowego poczucia humoru, niezwykłej erudycji, inspirujących rozmów i ciepła Jego obecności” - podkreśliła w krótkim komunikacie rodzina artysty.</description>
-      <pubDate>Sat, 05 Dec 2026 10:08:00 GMT</pubDate>
-      <guid isPermaLink="false">50b0d47a6e9a</guid>
-      <source url="https://www.rmf24.pl/fakty/kultura/news-jerzy-antkowiak-nie-zyje-byl-wybitnym-projektantem-mody,nIdn,1029111">RMF24</source>
+      <title>Kierunek wschód. Premier w poniedziałek poleci rozmawiać z Chińczykami</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/119da47a1276</link>
+      <description>Premier Donald Tusk w przyszłym tygodniu odwiedzi Chiny. Ma rozmawiać z władzami w Pekinie o zmniejszeniu nierównowagi w handlu między Chinami a Polską oraz całą Unią Europejską – poinformowała Kancelaria Prezesa Rady Ministrów.</description>
+      <pubDate>Sat, 05 Dec 2026 17:48:00 GMT</pubDate>
+      <guid isPermaLink="false">119da47a1276</guid>
+      <source url="https://www.rmf24.pl/fakty/polska/news-kierunek-wschod-premier-w-poniedzialek-poleci-rozmawiac-z-ch,nIdn,1029140">RMF24</source>
     </item>
     <item>
-      <title>Tragedia na gali Gromda 27. Janusz Magdon zmarł po nokaucie</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/302b40094eac</link>
-      <description>Organizacja Gromda poinformowała o śmierci Janusza Magdona, zawodnika walk na gołe pięści. Mężczyzna doznał śmiertelnych obrażeń podczas piątkowej gali w mazowieckich Pionkach.</description>
-      <pubDate>Sat, 05 Dec 2026 10:08:00 GMT</pubDate>
-      <guid isPermaLink="false">302b40094eac</guid>
-      <source url="https://www.rmf24.pl/regiony/warszawa/news-tragedia-na-gali-gromda-27-janusz-magdon-zmarl-po-nokaucie,nIdn,1029112">RMF24</source>
+      <title>Yes, P-256 is probably cooked</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/a8aec6065c8a</link>
+      <description>The canary has submitted its two weeks’ notice.</description>
+      <pubDate>Sat, 05 Dec 2026 17:37:21 GMT</pubDate>
+      <guid isPermaLink="false">a8aec6065c8a</guid>
+      <source url="https://www.int08h.com/post/how-cooked-are-your-keys/">Hacker News</source>
     </item>
     <item>
-      <title>From &apos;Signalgate&apos; to White House press secretary: Who is Trump&apos;s new spokesman Mike Waltz?</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/4148ddd94ea9</link>
-      <description>Waltz is set to take over in January, after the role was left vacant following Katie Zacharia&apos;s five-day tenure in October.</description>
-      <pubDate>Sat, 05 Dec 2026 10:04:08 GMT</pubDate>
-      <guid isPermaLink="false">4148ddd94ea9</guid>
-      <source url="https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+      <title>Lepiej późno niż wcale, czyli jak wylądowałam w spektrum autyzmu [KOMENTARZ]</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/1714e18a64a7</link>
+      <description>Krytycy „mody na ADHD” zdają się nie dostrzegać równoległej plagi w świecie neuroodmienności: przybywa diagnoz autyzmu. Za trend w dużej mierze odpowiadają kobiety i dziewczęta, które do niedawna wymykały się skrojonym pod chłopców kryteriom diagnostycznym. Nie bez znaczenia są też tzw. późne diagnozy.</description>
+      <pubDate>Sat, 05 Dec 2026 17:31:00 GMT</pubDate>
+      <guid isPermaLink="false">1714e18a64a7</guid>
+      <source url="https://www.rynekzdrowia.pl/Neurologia/Lepiej-pozno-niz-wcale-czyli-jak-wyladowalam-w-spektrum-autyzmu-KOMENTARZ,292108,208.html">Rynek Zdrowia</source>
     </item>
     <item>
-      <title>Wybrano najlepszą zupę dla jelit. To polski klasyk</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/3a61f5db8be2</link>
-      <description>Wzdęcia, nadmierna produkcja gazów i uczucie rozpierania brzucha mogą skutecznie uprzykrzyć życie. Przy problemach jelitowych szczególne znaczenie ma to, co trafia na talerz. Jedna z tradycyjnych polskich zup może być dobrym wyborem dla osób z SIBO i zespołem jelita drażliwego. Wystarczy odpowiednio zmodyfikować jej skład i sposób przygotowania.</description>
-      <pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="false">3a61f5db8be2</guid>
-      <source url="https://www.rynekzdrowia.pl/Badania-i-rozwoj/Wybrano-najlepsza-zupe-dla-jelit-To-polski-klasyk,292130,11.html">Rynek Zdrowia</source>
+      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/4dc1b7a8c050</link>
+      <description>We&apos;re publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government&apos;s call to move quickly to post-quantum standards.</description>
+      <pubDate>Sat, 05 Dec 2026 17:22:31 GMT</pubDate>
+      <guid isPermaLink="false">4dc1b7a8c050</guid>
+      <source url="https://www.anthropic.com/news/joint-statement-cryptography">Hacker News</source>
     </item>
     <item>
-      <title>Świnka biegała po osiedlu. Straż miejska mówi o „wyjątkowym wyzwaniu”</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/b09450936f4a</link>
-      <description>Krakowscy strażnicy miejscy w sobotni poranek zmierzyli się z niecodziennym wyzwaniem. Łapali świnkę wietnamską, która biegała po osiedlu.</description>
-      <pubDate>Sat, 05 Dec 2026 09:40:00 GMT</pubDate>
-      <guid isPermaLink="false">b09450936f4a</guid>
-      <source url="https://www.rmf24.pl/regiony/krakow/news-swinka-biegala-po-osiedlu-straz-miejska-mowi-o-wyjatkowym-wy,nIdn,1029110">RMF24</source>
+      <title>Największy klasztor w kraju ma ponad 800 lat. Dolnośląska perła baroku wciąż czeka na odkrycie</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/b220a8a55d67</link>
+      <description>Na Dolnym Śląsku, niedaleko Wrocławia, znajduje się niezwykły zabytek, którego rozmiary potrafią zaskoczyć nawet najbardziej zapalonych miłośników architektury. To Opactwo Cystersów w Lubiążu – największy zespół klasztorny w Polsce i największe opactwo cysterskie na świecie. Monumentalna budowla, pełna zabytkowych sal, bogatych zdobień i tajemniczych zakamarków, jest jednym z najważniejszych świadectw dawnej potęgi Śląska.</description>
+      <pubDate>Sat, 05 Dec 2026 17:19:00 GMT</pubDate>
+      <guid isPermaLink="false">b220a8a55d67</guid>
+      <source url="https://www.rmf24.pl/regiony/wroclaw/news-najwiekszy-klasztor-w-kraju-ma-ponad-800-lat-dolnoslaska-per,nIdn,1028710">RMF24</source>
     </item>
     <item>
-      <title>1 lutego ruszy machina. Wojsko wyśle karty mobilizacyjne, a kolor paska jest decydujący</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/f20311b1cd4a</link>
-      <description>Około 245 tys. osób ma zostać objętych obowiązkową kwalifikacją wojskową w 2027 roku. Komisje rozpoczną pracę 1 lutego, a wezwania otrzymają zarówno mężczyźni, jak i określone grupy kobiet. Niezależnie od kwalifikacji wojskowej Wojskowe Centra Rekrutacji wydają również karty mobilizacyjne. Znaczenie dokumentu zależy m.in. od koloru umieszczonego na nim paska.</description>
-      <pubDate>Sat, 05 Dec 2026 09:20:00 GMT</pubDate>
-      <guid isPermaLink="false">f20311b1cd4a</guid>
-      <source url="https://www.rynekzdrowia.pl/Prawo/1-lutego-ruszy-machina-Wojsko-wysle-karty-mobilizacyjne-a-kolor-paska-jest-decydujacy,292129,2.html">Rynek Zdrowia</source>
+      <title>Kacper Tomasiak w czołowej dziesiątce w Wiśle. Triumf Anze Laniska</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/9c5c73aed670</link>
+      <description>Emocje do ostatniego skoku, dobra forma Polaka i triumf Słoweńca – tak wyglądał sobotni konkurs Pucharu Świata w skokach narciarskich w Wiśle. Kacper Tomasiak zajął wysokie, 10. miejsce, a zwycięstwo odniósł Anze Lanisek, który po raz 12. w karierze stanął na najwyższym stopniu podium.</description>
+      <pubDate>Sat, 05 Dec 2026 17:19:00 GMT</pubDate>
+      <guid isPermaLink="false">9c5c73aed670</guid>
+      <source url="https://www.rmf24.pl/fakty/sport/news-kacper-tomasiak-w-czolowej-dziesiatce-w-wisle-triumf-anze-la,nIdn,1029138">RMF24</source>
     </item>
   </channel>
 </rss>
