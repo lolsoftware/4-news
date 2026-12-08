@@ -1,0 +1,13 @@
+{
+  "id": "cf8d9999e31e",
+  "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+  "originalTitle": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+  "source": "TechCrunch",
+  "category": "Tech",
+  "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+  "publishedAt": "2026-12-08T14:56:14.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div>\n<div><p><span>In Brief</span></p><div>\n<p>Posted:</p> <p><time datetime=\"2026-12-08T06:56:14-08:00\">6:56 AM PST · December 8, 2026</time></p></div>\n</div> <div>\n<p id=\"speakable-summary\">TeamViewer, the maker of the widely used remote access software, is urging customers to update their software to <a rel=\"nofollow\" href=\"https://nvd.nist.gov/vuln/detail/cve-2026-125690\">fix a top-rated security vulnerability</a> that can let hackers remotely view a customer’s device without needing a password.</p>\n\n<p>In an <a rel=\"nofollow\" href=\"https://services.teamviewer.com/html_mail.jsp?params=0heKGd4KjhhQrRBQ3rPlAibeaP28AKOQxCzhIEOEbGfARkZ39wjGiVcrbOHHylEX52Hsd57cUik71XYWbmAnnzlsBcWofVQvMUCeVwLT%2BykKChT3%2Fv%2Bqx%2BzTDuE3xJTO\">email sent to customers</a>, TeamViewer said it had “no indication of active exploitation,” but warned that the flaw could allow hackers to remotely access devices over the internet and plant malicious software.</p> <p>The company said it had enacted server-side protections to limit potential hacks, such as only allowing affected versions of its software to accept incoming connections from others who have previously successfully connected to them before. TeamViewer said that this protection “does not replace the security update.”</p>\n\n<p>In its alert, the company recommended “stopping” the TeamViewer applications and services on affected devices until they are updated.</p>\n\n<p>Cyberattackers <a href=\"https://techcrunch.com/2023/01/26/us-federal-agencies-hacked-remote-access-tools/\">regularly rely on remote-access software</a>, including TeamViewer, to penetrate systems by tricking victims into downloading the software that allows them to break in.</p>\n</div> </div><div><div>\n\t<div> <div> <h3>Newsletters</h3> </div> <p>Subscribe for the industry’s biggest tech news</p>\n\t</div>\n\t<form method=\"POST\" action=\"/\"> </form> </div> <div>\n\n<h2>Related</h2> </div> <p>\n<h2 id=\"h-latest-in\">Latest in Security</h2>\n</p> </div></div>",
+  "image": "images/cefdf2280fcc.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
