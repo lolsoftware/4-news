@@ -1,0 +1,13 @@
+{
+  "id": "176f8f92eb0b",
+  "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+  "originalTitle": "Outlook classic users will dodge a 2027 forced migration bullet",
+  "source": "Ars Technica",
+  "category": "Tech",
+  "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+  "publishedAt": "2026-12-08T23:09:00.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <p>Fans of the classic Outlook for Windows can be relieved for a little while longer. Microsoft has reversed course on a decision that would have automatically migrated users to the new Outlook in 2027. Users of the classic Outlook can continue with the email software package they’re already familiar with, according to <a href=\"https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability\">updated documentation</a> on Microsoft’s Learn site.</p>\n<p>As reported by <a href=\"https://www.windowslatest.com/2026/12/08/outlook-classic-holdouts-win-microsoft-planned-to-switch-you-to-new-outlook-without-asking-in-2027-and-it-has-now-quietly-backed-down/\">Windows Latest</a>, the December 4 update to Microsoft’s documentation keeps the new Outlook experience optional. The company updated the wording to say that “Microsoft won’t automatically migrate users or change your organization’s configuration as part of this phase.” IT administrators will be able to choose whether to begin migrating their organization’s users to the new Outlook, with “end users able to opt out.”</p>\n<p>Microsoft originally planned to roll out the opt-out phase in April 2026, but postponed it to March 2027 to give organizations more time to prepare for the transition. Now, Microsoft has abandoned plans for any automatic migration in the opt-out phase, and the March 2027 date will serve as a recommended start date for administrator-controlled migration. A look at the same Microsoft Learn page <a href=\"https://web.archive.org/web/20261011180758/https://learn.microsoft.com/en-us/microsoft-365-apps/outlook/get-started/guide-product-availability\">on the Wayback Machine</a> from October highlights the change. The site previously stated that “In this stage, new Outlook is on by default, automatically bringing users into the new experience.”</p>\n<p>That doesn’t mean you’ll have the option forever. Microsoft has committed to supporting classic Outlook through “at least 2029.” The company hasn’t stated whether classic Outlook will be retired when 2029 arrives, only that support will continue until then.</p> </div></div>",
+  "image": "images/51b0de0b0907.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
