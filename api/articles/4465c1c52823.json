@@ -1,0 +1,13 @@
+{
+  "id": "4465c1c52823",
+  "title": ".NET Framework flaw lets unauthenticated attackers run code",
+  "originalTitle": ".NET Framework flaw lets unauthenticated attackers run code",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+  "publishedAt": "2026-12-09T21:03:04.000Z",
+  "content": "<p>Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce\nComments URL: https://news.ycombinator.com/item?id=50828804\nPoints: 209\n# Comments: 83</p>",
+  "image": null,
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
