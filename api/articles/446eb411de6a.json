@@ -1,0 +1,13 @@
+{
+  "id": "446eb411de6a",
+  "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+  "originalTitle": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+  "source": "Ars Technica",
+  "category": "Tech",
+  "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+  "publishedAt": "2026-12-10T17:25:57.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <p>Gemini Notebook (previously known as <a href=\"https://arstechnica.com/gadgets/2023/07/googles-new-notebooklm-app-builds-a-custom-ai-based-on-a-source-document/\">NotebookLM</a>) was one of Google’s earliest generative AI products. Today, Gemini is baked into virtually every Google product and service, but the AI research tool is still getting plenty of attention. Google has now migrated Gemini Notebook to the latest Gemini 4 models, a move that the company claims will make chats much more useful and accurate.</p>\n<p>Google began releasing models in the <a href=\"https://arstechnica.com/google/2026/09/google-announces-gemini-4-argon-ai-model-but-you-cant-use-it-yet/\">Gemini 4 family</a> this fall, once again making Google’s AI products competitive with those from other leading AI labs. While basic notebook functionality was already available with the updated models in the Gemini app, adding Gemini 4 to the core Gemini Notebook product unlocks additional functionality.</p>\n<p><a href=\"https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/\">According to Google</a>, Gemini Notebook’s outputs will now be much more grounded in reality. In the company’s internal NotebookBench test, the move to Gemini 4 reduced total hallucinations by 93 percent. Citation accuracy was improved by 21 percent as well. Google also dubiously claims that Gemini 4 eliminated 100 percent of “major factual errors” compared to Gemini 3.</p> <p>The vibes people get from Gemini Notebook should be much improved with this update. Google says testers preferred Gemini 4-based outputs in Notebook nearly 90 percent of the time. Even with large source libraries (up to 600 items as of this update), Gemini Notebook will output better answers. Google notes that the rate of “unhelpful” responses as marked by users is down by a third with the new models. Gemini Notebook is also about twice as likely to write and run custom code to make precise calculations based on your sources.</p> </div></div>",
+  "image": "images/57658714c065.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
