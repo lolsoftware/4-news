@@ -1,0 +1,13 @@
+{
+  "id": "7a240e929285",
+  "title": "Unblockable Communication with Gravity [pdf]",
+  "originalTitle": "Unblockable Communication with Gravity [pdf]",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://arxiv.org/abs/2511.16710",
+  "publishedAt": "2026-12-13T03:09:09.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div id=\"content-inner\"> <p><a href=\"https://arxiv.org/pdf/2511.16710\">View PDF</a> <a href=\"https://arxiv.org/html/2511.16710v2\">HTML (experimental)</a></p><blockquote> <span>Abstract:</span>All modern wireless communication technologies are based on electromagnetism. However, electromagnetic signals are susceptible to screening and blocking, so their availability cannot be guaranteed in adverse environments. This raises a fundamental question: Can information be transmitted through a truly unblockable channel? Here we show that gravity, unlike electromagnetism, offers such a path. We propose and implement a wireless communication protocol in which a broadcaster encodes a binary message by moving a mass, while a receiver detects the resulting gravitational signal with a gravimeter. We validate this scheme experimentally, successfully transmitting a gravitational message a distance of $\\approx$ 0.7 m through a brick wall at a rate of 1 bit min$^{-1}$. These results establish gravity as a viable platform for unblockable communication. </blockquote> <!--CONTEXT--> </div><div> <h2>Submission history</h2><p> From: Charles Woffinden [<a href=\"https://arxiv.org/show-email/c53c75d9/2511.16710\" rel=\"nofollow\">view email</a>] <br> <strong><a href=\"https://arxiv.org/abs/2511.16710v1\" rel=\"nofollow\">[v1]</a></strong> Thu, 20 Nov 2025 05:46:48 UTC (445 KB)<br> <strong>[v2]</strong> Sat, 28 Nov 2026 22:42:14 UTC (491 KB)<br>\n</p></div></div>",
+  "image": null,
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
