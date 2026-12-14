@@ -1,0 +1,13 @@
+{
+  "id": "3d39d1aba1ad",
+  "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+  "originalTitle": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+  "source": "TechCrunch",
+  "category": "Tech",
+  "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+  "publishedAt": "2026-12-14T19:20:57.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div>\n<div><p><span>In Brief</span></p><div>\n<p>Posted:</p> <p><time datetime=\"2026-12-14T11:20:57-08:00\">11:20 AM PST · December 14, 2026</time></p></div>\n</div> <div>\n<p id=\"speakable-summary\">ClickHouse, a startup that offers a database and other data infrastructure for AI agents, <a rel=\"nofollow\" href=\"https://clickhouse.com/blog/clickhouse-raises-500-million-series-e\">announced</a> that it raised a $500 million Series E at a $25 billion valuation led by Growth Equity at Goldman Sachs Alternatives.</p>\n\n<p>ClickHouse had previously raised a $400 million Series D at a $15 billion valuation in January, led by Dragoneer.</p> <p>ClickHouse offers a managed Postgres database service, as well as observability and security services. The company says its database and related services can store petabytes of data. Users can scour billions of rows of data per second to return queries in milliseconds, even as the database gets pounded by many AI agents working concurrently. The company says it does this at a fraction of the cost of legacy databases and big data systems. </p>\n\n<p>Following its last raise in January, the startup acquired Langfuse, the open-source LLM observability platform that helps to trace, monitor, and evaluate the performance of AI agents.</p>\n\n<p>In May, ClickHouse told TechCrunch that its <a href=\"https://techcrunch.com/2026/05/27/clickhouse-triples-annualized-revenue-to-250m-charting-a-path-toward-an-ipo/\">annualized revenue run rate was $250 million</a> and it had 4,000 customers. The company says that as of December, it has more than 5,000 customers including big names like Cisco, Lovable, Meta, Ramp, Sierra, Tesla, and Visa.</p>\n</div> </div><div><div>\n\t<div> <div> <h3>Newsletters</h3> </div> <p>Subscribe for the industry’s biggest tech news</p>\n\t</div>\n\t<form method=\"POST\" action=\"/\"> </form> </div> <div>\n\n<h2>Related</h2> </div> <p>\n<h2 id=\"h-latest-in\">Latest in Fundraising</h2>\n</p> </div></div>",
+  "image": "images/2a0be7178e31.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
