@@ -1,0 +1,13 @@
+{
+  "id": "c99de030beff",
+  "title": "Xbox szykuje rewolucję. Wersja na PC odpala się w mniej niż 2 sekundy",
+  "originalTitle": "Xbox szykuje rewolucję. Wersja na PC odpala się w mniej niż 2 sekundy",
+  "source": "Antyweb",
+  "category": "Tech",
+  "url": "https://antyweb.pl/xbox-szykuje-rewolucje-wersja-na-pc-odpala-sie-w-mniej-niz-2-sekundy",
+  "publishedAt": "2026-12-15T12:15:17.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div data-v-0e81b5a5=\"\"> <p data-v-0e81b5a5=\"\">Asha Sharma ogłosiła właśnie wielki sukces Xboxa. Aplikacja na PC właśnie jest ulepszana i można ją uruchomić w mniej niż dwie sekundy.</p> <!----> <!----> </div><div data-v-0e81b5a5=\"\"><p>Xbox jest częścią Microsoftu i to widać. Obie marki mają problem z tworzeniem aplikacji, które będą działały szybko, niezawodnie, a do tego jeszcze nie zjedzą gigantycznej ilości RAM-u. Odpalasz komputer, chcesz szybko włączyć grę, ale ślamazarny program Xboxa na PC ładuje się w nieskończoność. Okazuje się, że w niedalekiej przyszłości ten problem może zniknąć całkowicie.</p>  <p>Nowa wersja aplikacji Xbox na PC, przepisana w języku Rust, ma startować w mniej niż dwie sekundy, a w testach wewnętrznych udało się osiągnąć 1,7 sekundy do ekranu głównego. Dla porównania: odświeżona wersja z listopada potrzebowała 4,6 sekundy, a obecna aplikacja aż 10,7 sekundy.</p> <h2>Nowa aplikacja Xboxa to krok w dobrą stronę</h2> <p>Rust nie jest przypadkowym wyborem. To język programowania ceniony za wydajność i ostrożne zarządzanie pamięcią. Dzięki temu aplikacja może działać szybciej i zużywać mniej zasobów. Według informacji na stronie Xbox Labs nawet do 60 proc. szybciej i do 70 proc. mniej pamięci niż wersja odświeżona w listopadzie.</p>  <p>Nowa wersja to pierwszy eksperyment Xbox Labs, czyli inicjatywy Microsoftu, która ma pozwalać sprawdzać wczesne pomysły z udziałem publiczności. CTO Xbox Scott Van Vliet zapowiedział podgląd na X, pisząc, że to prototyp i że zespół czeka na opinie. Z kolei CEO Xbox Asha Sharma podkreśliła, że zaledwie dwa tygodnie po ostatnim przyspieszeniu aplikacji „mały zespół przepisał ją w Rust”.</p> <p>Na razie podgląd jest dostępny tylko dla członków programu Xbox Insiders na komputerach z Windows. Chętni mogą włączyć go przez aplikację Xbox Insider Hub: w sekcji Previews wybierają PC Gaming, przechodzą do Manage, zaznaczają Xbox Labs i zapisują zmiany, a następnie aktualizują aplikację Xbox przez Microsoft Store.</p> <p>Grafika: Xbox</p></div></div>",
+  "image": "images/408ad1c016e3.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}

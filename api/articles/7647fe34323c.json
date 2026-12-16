@@ -1,0 +1,13 @@
+{
+  "id": "7647fe34323c",
+  "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+  "originalTitle": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+  "source": "Ars Technica",
+  "category": "Tech",
+  "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+  "publishedAt": "2026-12-14T21:28:02.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <p>SpaceX did not say whether the lower number of satellites was directly related to the desire to recover Super Heavy safely, but it seems likely. Reducing the rocket’s payload mass would allow Super Heavy to end its ascent burn slightly earlier, preserving more propellant for its boostback and landing burns. After Flight 15, SpaceX founder Elon Musk said on X that ending the firing of the Raptor 3 engines one second earlier would have left enough propellant to attempt a first-stage catch.</p>\n<p>“The booster is meant to land with tiny residuals, so the solution is to improve engine performance and performance consistency (underway with Raptor V3.2), as well as adjust flight software to do MECO1 about one second earlier to ensure enough propellant for boostback and landing (tiny change),” <a href=\"https://x.com/elonmusk/status/2121648438144024943\">Musk wrote</a>.</p>\n<p>Even a change of a single second is meaningful. Firing at full thrust, the 33 Raptor engines consume an astonishing 25 metric tons of propellant per second.</p>\n<h2>SpaceX confirms timeline change</h2>\n<p>Sure enough, the published timeline for Flight 16 shows that main-engine cutoff is due to occur at 2 minutes and 18 seconds into the flight, one second less than on Flight 15. With this change, SpaceX appears to be signaling that booster recovery is a higher priority than near-term incremental gains in Starlink connectivity in orbit. Given that the whole point of Starship is full and rapid reuse of the vehicle, this is no surprise.</p>\n<p>SpaceX said the 75-minute launch window will open at 3 pm local time in Texas (4 pm ET, 21:00 UTC) on Sunday. There are additional launch opportunities on December 21 and December 22 before the company stands down for <del>Festivus</del> the US holiday season.</p>\n<p>Launch attempts, if necessary, would resume on January 4.</p> </div></div>",
+  "image": "images/a4c3de21ffb1.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
