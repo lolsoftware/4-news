@@ -1,0 +1,13 @@
+{
+  "id": "abf103fce074",
+  "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+  "originalTitle": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://cloud-lab-lovis.vercel.app/",
+  "publishedAt": "2026-12-16T10:14:21.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"> <canvas id=\"sky\" tabindex=\"0\" aria-label=\"Volumetric clouds. Drag to orbit, scroll to fly closer. Right-drag to move the sun.\"></canvas> <p>Preparing the sky…</p> <dialog id=\"film\"> <video id=\"player\" aria-label=\"Cloud Lab · Making a cloud\" playsinline=\"\" controls=\"\" preload=\"none\" poster=\"https://cloud-lab-lovis.vercel.app/poster.jpg\"></video> </dialog> <dialog id=\"help\"> <div><h2>Flight controls</h2></div> <dl> <dt>Orbit</dt><dd>Drag to rotate. Scroll or pinch to move.</dd> <dt>Sun</dt><dd>Drag the light onto the sky. Right-drag works in any mode.</dd> <dt>Fly</dt><dd>Start a guided flight. Drag or move to take over. Tap Fly again to restart.</dd> <dt>W A S D</dt><dd>Fly forward, left, back or right.</dd> <dt>Q / E</dt><dd>Descend or climb. Shift boosts speed.</dd> <dt>M</dt><dd>Scrub a flight, change camera speed or shape the airflow.</dd> <dt>I</dt><dd>Inspect the field and light. Use ← / → to step between passes or presets.</dd> <dt>Space</dt><dd>Pause the clouds and guided flight.</dd> <dt>R / N</dt><dd>Reset camera or try another seed.</dd> <dt>H / F</dt><dd>Hide controls or enter fullscreen. Double-tap or Esc to return.</dd> <dt>P</dt><dd>Save a clean PNG at the current aspect ratio.</dd> </dl> <a href=\"https://github.com/lovisdotio/cloud-lab\" target=\"_blank\" rel=\"noopener\">Cloud Lab on GitHub ↗</a> <a href=\"https://cloud-lab-lovis.vercel.app/CloudEngine.zip\" download=\"\"> <svg viewBox=\"0 0 24 24\"><path d=\"M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4\"></path></svg> Download WebGL engine </a> </dialog> </div>",
+  "image": "images/cdb36b873579.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
