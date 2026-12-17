@@ -1,0 +1,13 @@
+{
+  "id": "96e93181cf89",
+  "title": "Meta’s Muse wants to be the voice of your app",
+  "originalTitle": "Meta’s Muse wants to be the voice of your app",
+  "source": "TechCrunch",
+  "category": "Tech",
+  "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+  "publishedAt": "2026-12-17T18:00:31.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div>\n<p id=\"speakable-summary\">Meta has added a new model to its API called <a rel=\"nofollow\" href=\"https://research.meta.ai/blog/muse-realtime-voice\">Muse Realtime Voice</a>, a speech-to-speech model meant to provide fast replies with low-level reasoning. It’s not a <em>new</em> model exactly: it’s been powering the Muse assistant since launch, with help from various tools. Now that same model is available to developers who want to build a voice agent into their own app. </p>\n\n<p>The move comes as AI tools across the industry shift to emphasize voice controls. Earlier this week, OpenAI launched <a href=\"https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/\">its new voice-powered Skydive feature</a>; Anthropic <a href=\"https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/\">refreshed Claude’s voice-control features</a> just a few days later. </p> <p>There are plenty of voice models already competing with Muse Realtime Voice— Google’s Gemini 4 Live and OpenAI’s GPT-Live-1 in particular — but Meta hopes the low cost and strong benchmark scores will give Muse Realtime Voice a fighting chance. And of course, it helps that Muse is finding its own success, potentially giving Meta’s speech-to-speech model a halo effect. The model comes with more than 200 preset voices, and can be adjusted for personality and style.</p> </div></div>",
+  "image": "images/c339531f4f4a.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}

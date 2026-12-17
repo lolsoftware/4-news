@@ -1,0 +1,13 @@
+{
+  "id": "2ea3de41600a",
+  "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+  "originalTitle": "9.6 CVE in RedHat's Keycloak actively being exploited",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "publishedAt": "2026-12-17T20:44:55.000Z",
+  "content": "<p>Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227\nComments URL: https://news.ycombinator.com/item?id=50942394\nPoints: 122\n# Comments: 24</p>",
+  "image": null,
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
