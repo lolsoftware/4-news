@@ -1,0 +1,13 @@
+{
+  "id": "17c72e9ec794",
+  "title": "Caution: That typeface could be hazardous to your driving",
+  "originalTitle": "Caution: That typeface could be hazardous to your driving",
+  "source": "Ars Technica",
+  "category": "Tech",
+  "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+  "publishedAt": "2026-12-17T17:03:13.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <p>As you might expect, a busy modern display was harder to use: participants took longer to answer and were incorrect more often than with the legacy text-only display. When it came to the typeface effect, Eurostile resulted in more errors than Neue Frutiger or Roboto&nbsp;and increased the response time compared to either of the other typefaces. There was no difference in glance time between the different typefaces, but drivers exposed to Eurostile needed to look at the display more often.</p>\n<p>Perhaps the most interesting effect was the increase in steering entropy—a measure of how erratic the driver’s steering inputs are, compared to a baseline. Eurostile increased steering entropy compared to Neue Frutiger, although only with the modern and not the legacy display.</p>\n<p>The effects are not enormous. Eurostile increases response time by 18 percent and results in 4 percent more errors than Neue Frutiger, but it still meets all the requirements for ISO 15008. And as already noted, glance time was the same between typefaces: 670 ms, which is much less than laid out in the National Highway Traffic Safety Administration’s distracted driving guidelines requirement, which say that no glance should take a driver’s eyes off the road for more than two seconds and no task should take their eyes off the road for more than 12 seconds.</p>\n<p>That said, there is no need to over-interpret the study. The sample size was just 30 participants in total and got even smaller when eye tracking was lost for four of them. And even with the increase in steering entropy, we’re not talking about drivers losing control of their cars. And the mechanism by which the typefaces may be causing this effect is left for the field to settle at some point in the future. But it is another reminder that design choices have consequences.</p> </div></div>",
+  "image": "images/3edaf4ed5440.webp",
+  "readingTimeMin": 2,
+  "titleStatus": "skipped"
+}
