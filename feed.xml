@@ -5,8 +5,180 @@
     <link>https://lolsoftware.github.io/4-news</link>
     <description>Personal ad-free news feed with AI-rewritten headlines</description>
     <language>pl</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:53:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:06:20 GMT</lastBuildDate>
     <atom:link href="https://lolsoftware.github.io/4-news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Don&apos;t Pay Claude API Rates</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/c26f7d3e6897</link>
+      <description>If you’re paying Claude’s API rates, are you sure they aren’t
+fleecing you? Maybe you’re building an application that uses Anthropic’s
+models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me,
+you’re developing a little benchmark and you just want to see how
+Anthropic’s models stack up.</description>
+      <pubDate>Sat, 19 Dec 2026 22:47:07 GMT</pubDate>
+      <guid isPermaLink="false">c26f7d3e6897</guid>
+      <source url="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">Hacker News</source>
+    </item>
+    <item>
+      <title>SSHush – a policy-aware SSH agent</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/edbf63b3fd03</link>
+      <description>An SSH agent for macOS that shows who is asking for your keys, AI coding agents included. Touch ID approval once per session, keys protected by the Secure Enclave or a YubiKey.</description>
+      <pubDate>Sat, 19 Dec 2026 22:27:57 GMT</pubDate>
+      <guid isPermaLink="false">edbf63b3fd03</guid>
+      <source url="https://sshu.sh/">Hacker News</source>
+    </item>
+    <item>
+      <title>Rywale nie dotknęli piłki, a Barcelona już miała gola. Wielki wieczór Raphinhy</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/0cb39e05bd6b</link>
+      <description>Kolejny popis Barcelony i kolejny wielki wieczór Raphinhy. Mistrzowie Hiszpanii pokonali na Camp Nou Real Sociedad 3:0 w 18. kolejce LaLigi, a Brazylijczyk strzelił dwa kolejne gole. Duma Katalonii ni</description>
+      <pubDate>Sat, 19 Dec 2026 22:04:50 GMT</pubDate>
+      <guid isPermaLink="false">0cb39e05bd6b</guid>
+      <source url="https://eurosport.tvn24.pl/pilka-nozna/la-liga/2026-2027/fc-barcelona-pokonala-real-sociedad-w-meczu-18.-kolejki-laligi.-kolejne-gole-raphinhy-czerwona-kartka-martina_sto23366314/story.shtml">TVN24</source>
+    </item>
+    <item>
+      <title>King&apos;s Christmas message to come from Highgrove for first time</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/85c634c4df85</link>
+      <description>The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.</description>
+      <pubDate>Sat, 19 Dec 2026 22:02:29 GMT</pubDate>
+      <guid isPermaLink="false">85c634c4df85</guid>
+      <source url="https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+    </item>
+    <item>
+      <title>Strictly Come Dancing crowns its latest winner </title>
+      <link>https://lolsoftware.github.io/4-news/#/article/d327b6b9d2ac</link>
+      <description>The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.</description>
+      <pubDate>Sat, 19 Dec 2026 21:49:01 GMT</pubDate>
+      <guid isPermaLink="false">d327b6b9d2ac</guid>
+      <source url="https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+    </item>
+    <item>
+      <title>Review: With Dune Part III, we have a sci-fi trilogy for the ages</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/0c3f8b373146</link>
+      <description>The vibes are great. Just don&apos;t think too hard about the glaring inconsistencies in plot, Paul Atreides&apos;</description>
+      <pubDate>Sat, 19 Dec 2026 21:46:30 GMT</pubDate>
+      <guid isPermaLink="false">0c3f8b373146</guid>
+      <source url="https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/">Ars Technica</source>
+    </item>
+    <item>
+      <title>Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/65fe5a468b57</link>
+      <description>NYC passed a separate ban on December 12.</description>
+      <pubDate>Sat, 19 Dec 2026 21:26:42 GMT</pubDate>
+      <guid isPermaLink="false">65fe5a468b57</guid>
+      <source url="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Zbigniew Hołdys odczytał SMS-a do Jerzego Owsiaka. „To okropne”</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/37d27aa0fffb</link>
+      <description>Zbigniew Hołdys napisał SMS-a do Jerzego Owsiaka po decyzji o rezygnacji z kierowania Wielką Orkiestrą Świątecznej Pomocy. Muzyk odczytał jej treść w programie „Fakty po Faktach” w TVN24. Jego zdaniem nadchodzący finał może okazać się wyjątkowy. „Jestem przekonany, że pobije wszelkie rekordy” – powiedział muzyk.</description>
+      <pubDate>Sat, 19 Dec 2026 21:24:00 GMT</pubDate>
+      <guid isPermaLink="false">37d27aa0fffb</guid>
+      <source url="https://www.rmf24.pl/fakty/polska/news-zbigniew-holdys-odczytal-sms-a-do-jerzego-owsiaka-to-okropne,nIdn,1031089">RMF24</source>
+    </item>
+    <item>
+      <title>Nokaut w 18 sekund. Artur Szpilka mistrzem KSW</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/bbf10e61d2da</link>
+      <description>Duży sukces Artura Szpilki. 37-latek błyskawicznie znokautował w Gliwicach Słowaka Stefana Vojcaka i został tymczasowym mistrzem KSW w wadze ciężkiej. Sędzia przerwał walkę już po 17 sekundach.</description>
+      <pubDate>Sat, 19 Dec 2026 21:17:16 GMT</pubDate>
+      <guid isPermaLink="false">bbf10e61d2da</guid>
+      <source url="https://eurosport.tvn24.pl/mieszane-sztuki-walki/artur-szpilka-pokonal-stefana-vojcaka-i-zostal-tymczasowym-mistrzem-wagi-ciezkiej-ksw.-nokaut-w-kilkanascie-sekund_sto23366322/story.shtml">TVN24</source>
+    </item>
+    <item>
+      <title>Signal Desktop Retains Contact Info After You Delete a Chat</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/7e9c4f897f00</link>
+      <description>RESIDENT.NGO | 23 October 2026 Part I. What people at risk of device searches should know What we found While examining our own backup of a Signal Desktop database, we found something unexpected: it still contained dozens of highly sensitive contacts that we believed we had deleted long ago. Some…</description>
+      <pubDate>Sat, 19 Dec 2026 20:49:45 GMT</pubDate>
+      <guid isPermaLink="false">7e9c4f897f00</guid>
+      <source url="https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/">Hacker News</source>
+    </item>
+    <item>
+      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/eea2e5520836</link>
+      <description>An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</description>
+      <pubDate>Sat, 19 Dec 2026 20:43:28 GMT</pubDate>
+      <guid isPermaLink="false">eea2e5520836</guid>
+      <source url="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">TechCrunch</source>
+    </item>
+    <item>
+      <title>First Lady Melania Trump calls Republican&apos;s Epstein allegations &apos;lies&apos;</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/231f0c25082d</link>
+      <description>Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.</description>
+      <pubDate>Sat, 19 Dec 2026 20:38:17 GMT</pubDate>
+      <guid isPermaLink="false">231f0c25082d</guid>
+      <source url="https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+    </item>
+    <item>
+      <title>Płoną flagi Unii Europejskiej. Francja znów protestuje, tysiące osób na ulicach</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/50bf60f64e77</link>
+      <description>W kolejnych protestach przeciwko rosnącym kosztom życia we Francji wzięło w sobotę udział 73 tys. osób. Frekwencja była jednak mniejsza niż podczas poprzednich demonstracji. W obawie przed rozruchami policja zmobilizowała 70 tys. funkcjonariuszy. W niektórych miastach doszło do starć, zatrzymano blisko 400 osób.</description>
+      <pubDate>Sat, 19 Dec 2026 20:31:00 GMT</pubDate>
+      <guid isPermaLink="false">50bf60f64e77</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-plona-flagi-unii-europejskiej-francja-znow-protestuje-tysiac,nIdn,1031088">RMF24</source>
+    </item>
+    <item>
+      <title>Potężne eksplozje pod Belgradem. USA wskazują na rosyjski wywiad wojskowy</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/9e506c0c41f9</link>
+      <description>Amerykańska wspólnota wywiadowcza oceniła, że za serią potężnych eksplozji w fabryce materiałów wybuchowych w Bariczu pod Belgradem może stać rosyjski wywiad wojskowy GRU – podał „New York Times”. W wybuchach zginęło 16 osób, a ponad 1700 zostało rannych.</description>
+      <pubDate>Sat, 19 Dec 2026 20:20:00 GMT</pubDate>
+      <guid isPermaLink="false">9e506c0c41f9</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-potezne-eksplozje-pod-belgradem-usa-wskazuja-na-rosyjski-wyw,nIdn,1031087">RMF24</source>
+    </item>
+    <item>
+      <title>Borussia popsuła sobie święta. Straciła fotel lidera Bundesligi </title>
+      <link>https://lolsoftware.github.io/4-news/#/article/d03dfb116fc1</link>
+      <description>Bolesne potknięcie Borussii Dortmund. Drużyna zajmująca przed weekendem pierwsze miejsce w tabeli Bundesligi przegrała w Lipsku z RB 0:2. Oznacza to, że nowy rok kalendarzowy w roli lidera rozpocznie </description>
+      <pubDate>Sat, 19 Dec 2026 20:19:13 GMT</pubDate>
+      <guid isPermaLink="false">d03dfb116fc1</guid>
+      <source url="https://eurosport.tvn24.pl/pilka-nozna/bundesliga/2026-2027/rb-lipsk-pokonal-borussie-dortmund-w-14.-kolejce-bundesligi.-bayer-leverkusen-bedzie-nowym-liderem_sto23366303/story.shtml">TVN24</source>
+    </item>
+    <item>
+      <title>Wybuchy w Serbii. NYT: wywiad USA ocenia, że stoją za nimi Rosjanie</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/f807767ae4cb</link>
+      <description>W środowisku agencji wywiadowczych Stanów Zjednoczonych panuje konsensus, że ​​to rosyjski wywiad wojskowy, znany jako GRU, odpowiada za wybuchy w fabryce materiałów wybuchowych w Bariczu w Serbii - podał dziennik &quot;The New York Times&quot;, cytując źródła zaznajomione ze sprawą.</description>
+      <pubDate>Sat, 19 Dec 2026 20:11:41 GMT</pubDate>
+      <guid isPermaLink="false">f807767ae4cb</guid>
+      <source url="https://tvn24.pl/swiat/serbia-wybuchy-w-fabryce-w-bariczu-nyt-wywiad-usa-ocenia-ze-stoja-za-tym-rosjanie-st9397129">TVN24</source>
+    </item>
+    <item>
+      <title>25. zwycięstwo z rzędu. Efektowny powrót Mathieu van der Poela</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/01bddb1e884c</link>
+      <description>Holender Mathieu van der Poel w sobotę zaliczył imponujący powrót do Pucharu Świata w kolarstwie przełajowym. Ośmiokrotny mistrz świata w tej konkurencji rozpoczął sezon 2026/27 od czwartej rundy w An</description>
+      <pubDate>Sat, 19 Dec 2026 20:08:37 GMT</pubDate>
+      <guid isPermaLink="false">01bddb1e884c</guid>
+      <source url="https://eurosport.tvn24.pl/kolarstwo-przelajowe/mathieu-van-der-poel-wygral-sobotni-wyscig-pucharu-swiata-202627-w-kolarstwie-przelajowym-w-antwerpii_sto23366288/story.shtml">TVN24</source>
+    </item>
+    <item>
+      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/dee0a60b2519</link>
+      <description>Anthropic said, &quot;We expect this approach to be unpopular.&quot;</description>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 GMT</pubDate>
+      <guid isPermaLink="false">dee0a60b2519</guid>
+      <source url="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Koniec alarmu na wschodzie Polski. RCB: Nie ma zagrożenia</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/bde6c5ad3a51</link>
+      <description>Rządowe Centrum Bezpieczeństwa poinformowało, że zakończył się atak powietrzny na Ukrainę. W nowym alercie wysłanym do mieszkańców części województw lubelskiego i podkarpackiego przekazano, że na terenie Polski nie ma zagrożenia.</description>
+      <pubDate>Sat, 19 Dec 2026 20:05:00 GMT</pubDate>
+      <guid isPermaLink="false">bde6c5ad3a51</guid>
+      <source url="https://www.rmf24.pl/fakty/polska/news-koniec-alarmu-na-wschodzie-polski-rcb-nie-ma-zagrozenia,nIdn,1031077">RMF24</source>
+    </item>
+    <item>
+      <title>Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/2662a8480491</link>
+      <description>Retired electromedicine technician, continues creating paintings with the grapel, a technique he invented to obtain realistic images of bluish tones</description>
+      <pubDate>Sat, 19 Dec 2026 20:02:01 GMT</pubDate>
+      <guid isPermaLink="false">2662a8480491</guid>
+      <source url="https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Zbigniew Hołdys wysłał wiadomość do Jerzego Owsiaka po jego decyzji. &quot;To okropne&quot;</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/f73cda649cbc</link>
+      <description>&quot;Współczuję ci z powodu hejtu. Coś wymyślisz, bo całkiem zniknąć nie możesz&quot; - to między innymi Zbigniew Hołdys napisał w wiadomości wysłanej do Jerzego Owsiaka po jego decyzji o rezygnacji z kierowania Wielką Orkiestrą Świątecznej Pomocy. Muzyk przeczytał jej treść w studiu &quot;Faktów po Faktach&quot; w TVN24. Mówił też o zbliżającym się 35. Finale WOŚP. Jak ocenił, &quot;będzie sukcesem, wielką manifestacją wsparcia dla Jurka&quot;.</description>
+      <pubDate>Sat, 19 Dec 2026 20:01:04 GMT</pubDate>
+      <guid isPermaLink="false">f73cda649cbc</guid>
+      <source url="https://tvn24.pl/polska/zbigniew-holdys-wyslal-wiadomosc-do-jerzego-owsiaka-po-jego-decyzji-przeczytal-ja-na-antenie-tvn24-st9397158">TVN24</source>
+    </item>
     <item>
       <title>Koniec wakacji w jednym terminie dla wszystkich. Ministerstwo Edukacji tłumaczy</title>
       <link>https://lolsoftware.github.io/4-news/#/article/e8553cf1529c</link>
@@ -14,6 +186,46 @@
       <pubDate>Sat, 19 Dec 2026 20:01:00 GMT</pubDate>
       <guid isPermaLink="false">e8553cf1529c</guid>
       <source url="https://www.rynekzdrowia.pl/Prawo/Koniec-wakacji-w-jednym-terminie-dla-wszystkich-Ministerstwo-Edukacji-tlumaczy,292497,2.html">Rynek Zdrowia</source>
+    </item>
+    <item>
+      <title>Wielki powrót Bieńka. Po operacji kolana zachwycił w półfinale KMŚ</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/f1b1e81c8745</link>
+      <description>Środkowy Aluronu CMC Warty Zawiercie ma za sobą trudne miesiące. W czerwcu tego roku przeszedł operację kolana, przez co zabrakło go w reprezentacji Polski podczas mistrzostw Europy. Teraz Mateusz Bie</description>
+      <pubDate>Sat, 19 Dec 2026 19:57:19 GMT</pubDate>
+      <guid isPermaLink="false">f1b1e81c8745</guid>
+      <source url="https://eurosport.tvn24.pl/siatkowka/mateusz-bieniek-bezbledny-w-meczu-aluron-cmc-warta-zawiercie-al-ahly-w-w-polfinale-klubowych-mistrzostw-swiata-2026_sto23366268/story.shtml">TVN24</source>
+    </item>
+    <item>
+      <title>Zakaz na korcie, zakaz na trybunach. Nie zobaczy debiutu partnera</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/89df9ebcdfbb</link>
+      <description>Marketa Vondrousova nie będzie mogła z trybun kibicować swojemu życiowemu partnerowi Andrew Paulsonowi podczas jego debiutu w nadchodzącym Australian Open. To pokłosie kary czteroletniego zawieszenia </description>
+      <pubDate>Sat, 19 Dec 2026 19:34:36 GMT</pubDate>
+      <guid isPermaLink="false">89df9ebcdfbb</guid>
+      <source url="https://eurosport.tvn24.pl/tenis/australian-open/2027/marketa-vondrousova-nie-bedzie-mogla-kibicowac-swojemu-chlopakowi-w-australian-open-2027_sto23366025/story.shtml">TVN24</source>
+    </item>
+    <item>
+      <title>Diane zbliżyła się do Hiszpanii. Fale mogą sięgać 12 metrów</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/3b7e1a8eff22</link>
+      <description>Hiszpania jest pod wpływem burzy Diane. Niesie ona silny wiatr, który powoduje wysokie fale - synoptycy ostrzegają, że mogą one sięgać nawet 12 metrów. Zagrożeniem będą także intensywne opady deszczu i śniegu.</description>
+      <pubDate>Sat, 19 Dec 2026 19:31:39 GMT</pubDate>
+      <guid isPermaLink="false">3b7e1a8eff22</guid>
+      <source url="https://tvn24.pl/tvnmeteo/swiat/diane-zblizyla-sie-do-hiszpanii-fale-moga-siegac-12-metrow-st9397084">TVN24</source>
+    </item>
+    <item>
+      <title>Dramatyczny wypadek strażaków. &quot;Na ratunek ruszyło aż 11 zastępów&quot;</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/59e147d988da</link>
+      <description>Wóz strażacki Ochotniczej Straży Pożarnej jechał na sygnale do pożaru samochodu, kiedy wypadł z drogi i uderzył w drzewo koło Rzęczkowa, miejscowości położonej mniej więcej w pół drogi między Bydgoszczą a Toruniem. Dwaj strażacy zostali ranni.</description>
+      <pubDate>Sat, 19 Dec 2026 19:31:01 GMT</pubDate>
+      <guid isPermaLink="false">59e147d988da</guid>
+      <source url="https://tvn24.pl/kujawsko-pomorskie/rzeczkowo-strazacy-osp-siemon-jechali-do-pozaru-uderzyli-w-drzewo-sa-ranni-st9397161">TVN24</source>
+    </item>
+    <item>
+      <title>License plate cameras appear to violate Pennsylvania law against surveillance</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/fc969e009acf</link>
+      <description>Flock cameras and other automated license plate readers have become ubiquitous across Pennsylvania, with some estimates placing more than 4,000 in the state.</description>
+      <pubDate>Sat, 19 Dec 2026 19:26:41 GMT</pubDate>
+      <guid isPermaLink="false">fc969e009acf</guid>
+      <source url="https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/">Hacker News</source>
     </item>
     <item>
       <title>Rosjanie uderzyli w wieżowiec w Zaporożu. Są zabici i ranni</title>
@@ -24,6 +236,22 @@
       <source url="https://www.rmf24.pl/fakty/swiat/news-rosjanie-uderzyli-w-wiezowiec-w-zaporozu-sa-zabici-i-ranni,nIdn,1031086">RMF24</source>
     </item>
     <item>
+      <title>Fatalny występ Polaków w Davos. Zatrzymali się na kwalifikacjach </title>
+      <link>https://lolsoftware.github.io/4-news/#/article/311ac9014f7e</link>
+      <description>To nie był dzień polskich snowboardzistów w szwajcarskim Davos. Żaden z reprezentantów Biało-Czerwonych nie zdołał przebrnąć kwalifikacji do zawodów Pucharu Świata w slalomie równoległym. Po zwycięstw</description>
+      <pubDate>Sat, 19 Dec 2026 19:20:32 GMT</pubDate>
+      <guid isPermaLink="false">311ac9014f7e</guid>
+      <source url="https://eurosport.tvn24.pl/snowboard/lucia-dalmasso-i-arnaud-gaudet-wygrali-zawody-pucharu-swiata-w-slalomie-rownoleglym-w-davos.-polacy-odpadli-w-kwalifikacjach_sto23366286/story.shtml">TVN24</source>
+    </item>
+    <item>
+      <title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/db679f147341</link>
+      <description>I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&apos;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; services. This goes into a request queue that you can view.</description>
+      <pubDate>Sat, 19 Dec 2026 19:18:21 GMT</pubDate>
+      <guid isPermaLink="false">db679f147341</guid>
+      <source url="https://news.ycombinator.com/item?id=50968901">Hacker News</source>
+    </item>
+    <item>
       <title>Zdrowie dzieci. Czas na koordynację i nowe e-narzędzia. „Nie mamy realnego nadzoru”</title>
       <link>https://lolsoftware.github.io/4-news/#/article/b69474d04307</link>
       <description>W opiece nad zdrowiem dziecka nie powinniśmy działać osobno, ale ściśle ze sobą współpracować. Potrzebna jest także opieka koordynowana, która pomoże w kontakcie z różnymi specjalistami na wszystkich poziomach, oraz e-narzędzia, aby najmłodsi znaleźli się w końcu w systemie opieki zdrowotnej - mówili eksperci podczas II Forum Zdrowia Dzieci w Katowicach.</description>
@@ -32,12 +260,44 @@
       <source url="https://www.rynekzdrowia.pl/Polityka-zdrowotna/Zdrowie-dzieci-Czas-na-koordynacje-i-nowe-e-narzedzia-Nie-mamy-realnego-nadzoru,292621,14.html">Rynek Zdrowia</source>
     </item>
     <item>
+      <title>Polak zginął na nartach we Włoszech</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/24a0256b5b0b</link>
+      <description>W sobotę w północnych Włoszech na nartach zginął Polak - podały włoskie media. Do wypadku doszło w rejonie Seiser Alm w regionie Trydent-Górna Adyga.</description>
+      <pubDate>Sat, 19 Dec 2026 19:07:20 GMT</pubDate>
+      <guid isPermaLink="false">24a0256b5b0b</guid>
+      <source url="https://tvn24.pl/tvnmeteo/swiat/wlochy-polak-zginal-w-wypadku-na-nartach-w-seiser-alm-st9397140">TVN24</source>
+    </item>
+    <item>
+      <title>Zawiercie poznało rywala w finale Klubowych Mistrzostw Świata</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/5834930805bb</link>
+      <description>Nie mogło być inaczej i nie było, choć drugi półfinał był zdecydowanie bardziej wyrównany niż pierwszy. Sir Sicoma Monini Perugia 3:0 (25:19, 25:19, 25:18) pokonała irański Foolad Sirdżan. W niedzieln</description>
+      <pubDate>Sat, 19 Dec 2026 19:06:43 GMT</pubDate>
+      <guid isPermaLink="false">5834930805bb</guid>
+      <source url="https://eurosport.tvn24.pl/siatkowka/aluron-cmc-warta-zawiercie-zagra-z-perugia-w-finale-klubowych-mistrzostw-swiata.-wlosi-pokonali-foolad-sirjan-iranian-30_sto23366282/story.shtml">TVN24</source>
+    </item>
+    <item>
+      <title>Apetyt rośnie w miarę jedzenia. O której godzinie niedzielny konkurs w Engelbergu?</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/1ad037d3117e</link>
+      <description>Przed Pucharem Świata w skokach narciarskich w Engelbergu ostatni przystanek. Zmagania na Gros-Titlis-Schanze zakończy niedzielny konkurs indywidualny mężczyzn. Czy będzie tak szczęśliwy dla polskich </description>
+      <pubDate>Sat, 19 Dec 2026 18:45:11 GMT</pubDate>
+      <guid isPermaLink="false">1ad037d3117e</guid>
+      <source url="https://eurosport.tvn24.pl/skoki-narciarskie/engelberg/2026/skoki-narciarskie-engelberg-2026.-o-ktorej-godzinie-niedzielny-konkurs-pucharu-swiata-gdzie-ogladac_sto23366271/story.shtml">TVN24</source>
+    </item>
+    <item>
       <title>Polski narciarz spadł z wysokości około 20 metrów. Tragedia na włoskim stoku</title>
       <link>https://lolsoftware.github.io/4-news/#/article/492809c0edc4</link>
       <description>Polski narciarz zginął w sobotę w rejonie Alpe di Siusi koło Bolzano, w regionie Trydent-Górna Adyga – podała agencja Ansa. Mężczyzna wypadł poza trasę, a następnie spadł z wysokości około 20 metrów. To drugi śmiertelny wypadek z udziałem Polaka w tym regionie w ciągu kilku dni.</description>
       <pubDate>Sat, 19 Dec 2026 18:42:00 GMT</pubDate>
       <guid isPermaLink="false">492809c0edc4</guid>
       <source url="https://www.rmf24.pl/fakty/swiat/news-polski-narciarz-spadl-z-wysokosci-okolo-20-metrow-tragedia-n,nIdn,1031085">RMF24</source>
+    </item>
+    <item>
+      <title>Niezwykły apel Fornala po awansie do finału Klubowych Mistrzostw Świata</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/bd7d997d48f8</link>
+      <description>Aluron CMC Warta Zawiercie rozbił Al Ahly Kair 3:0 i po raz pierwszy w historii awansował do finału Klubowych Mistrzostw Świata. Po spotkaniu Tomasz Fornal nie chciał jednak skupiać się wyłącznie na r</description>
+      <pubDate>Sat, 19 Dec 2026 18:31:33 GMT</pubDate>
+      <guid isPermaLink="false">bd7d997d48f8</guid>
+      <source url="https://eurosport.tvn24.pl/siatkowka/tomasz-fornal-apeluje-o-szacunek-dla-rywala.-aluron-cmc-warta-zawiercie-rozbila-al-ahly-i-zagra-w-finale-kms-2026_sto23366254/story.shtml">TVN24</source>
     </item>
     <item>
       <title>Ostra wymiana zdań między Kancelarią Prezydenta RP a rządem. „Tchórzliwe przerzucanie win”</title>
@@ -151,270 +411,6 @@ Comments URL: https://news.ycombinator</description>
       <pubDate>Sat, 19 Dec 2026 17:23:18 GMT</pubDate>
       <guid isPermaLink="false">146442813d81</guid>
       <source url="https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Historyczny dzień Tomasiaka. 19-latek wskoczył na podium Pucharu Świata</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/e695e366ddb8</link>
-      <description>Kacper Tomasiak zajął trzecie miejsce w sobotnim konkursie Pucharu Świata w skokach narciarskich w Engelbergu. Dla 19-letniego reprezentanta Polski to pierwsze podium w karierze i pierwsza obecność Polaka w czołowej trójce zawodów tego cyklu od marca 2025 roku.</description>
-      <pubDate>Sat, 19 Dec 2026 17:15:00 GMT</pubDate>
-      <guid isPermaLink="false">e695e366ddb8</guid>
-      <source url="https://www.rmf24.pl/fakty/sport/news-historyczny-dzien-tomasiaka-19-latek-wskoczyl-na-podium-puch,nIdn,1031081">RMF24</source>
-    </item>
-    <item>
-      <title>To najlepszy czas na poszukiwanie bursztynów. Gdzie nad Bałtykiem ich szukać i jak rozpoznać prawdziwy okaz</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/4e6962e55f3a</link>
-      <description>Grudzień to świetny miesiąc dla poszukiwaczy bursztynów. To właśnie teraz na morzu jest najwięcej sztormów, a taka pogoda sprzyja poszukiwaczom. Na co dzień bursztyny leżą przykryte piaskiem i mułem. Silne morskie fale z łatwością wymywają “złoto Bałtyku” na brzeg. Sprawdziliśmy, jak samodzielnie szukać bryłek żywicy i jak odróżnić prawdziwy bursztyn od podróbek.</description>
-      <pubDate>Sat, 19 Dec 2026 17:11:00 GMT</pubDate>
-      <guid isPermaLink="false">4e6962e55f3a</guid>
-      <source url="https://www.rmf24.pl/regiony/szczecin/news-to-najlepszy-czas-na-poszukiwanie-bursztynow-gdzie-nad-balty,nIdn,1030560">RMF24</source>
-    </item>
-    <item>
-      <title>Przelewy między małżonkami. Od 1 stycznia 2027 roku zmieniają się zasady</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/0888f64071cb</link>
-      <description>Od 1 stycznia 2027 r. pieniądze przekazywane przez jednego małżonka drugiemu na utrzymanie rodziny nie będą podlegały PIT, nawet jeśli małżonkowie mają ustanowioną rozdzielność majątkową. To efekt nowelizacji ustawy o podatku dochodowym od osób fizycznych.</description>
-      <pubDate>Sat, 19 Dec 2026 17:11:00 GMT</pubDate>
-      <guid isPermaLink="false">0888f64071cb</guid>
-      <source url="https://www.rynekzdrowia.pl/Prawo/Przelewy-miedzy-malzonkami-Od-1-stycznia-2027-roku-zmieniaja-sie-zasady,292523,2.html">Rynek Zdrowia</source>
-    </item>
-    <item>
-      <title>Google releases an open-source tool that reduces coding agent token usage</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/54c0130a1171</link>
-      <description>SpannerCG is an open-source code-graph indexer and MCP tool for Spanner that allows AI coding agents to use fewer tokens and make fewer tool calls.</description>
-      <pubDate>Sat, 19 Dec 2026 16:58:16 GMT</pubDate>
-      <guid isPermaLink="false">54c0130a1171</guid>
-      <source url="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner">Hacker News</source>
-    </item>
-    <item>
-      <title>Czy lampki choinkowe mogą zakłócać sygnał Wi-Fi? Sprawdź, jak uniknąć problemów z internetem podczas świąt</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/5bcdc9cae59c</link>
-      <description>Święta to czas, kiedy w wielu domach pojawiają się kolorowe dekoracje i lampki choinkowe. Jednak wraz z magią Bożego Narodzenia mogą pojawić się także problemy z domowym internetem. Czy popularna teoria o wpływie lampek choinkowych na sygnał Wi-Fi ma potwierdzenie w faktach? Sprawdzamy, jak świąteczne dekoracje mogą oddziaływać na domową sieć i co zrobić, by nie stracić dostępu do ulubionych filmów czy muzyki w najgorętszym okresie roku.</description>
-      <pubDate>Sat, 19 Dec 2026 16:51:00 GMT</pubDate>
-      <guid isPermaLink="false">5bcdc9cae59c</guid>
-      <source url="https://www.rmf24.pl/ciekawostki-rmf24/news-czy-lampki-choinkowe-moga-zaklocac-sygnal-wi-fi-sprawdz-jak-,nIdn,1030594">RMF24</source>
-    </item>
-    <item>
-      <title>Koniec alarmu na wschodzie Polski. RCB: Brak zagrożenia</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/a132d40f14dc</link>
-      <description>Rządowe Centrum Bezpieczeństwa odwołało w sobotę przed godz. 18 alert o zagrożeniu atakiem z powietrza, wysłany wcześniej do mieszkańców części województw lubelskiego i podkarpackiego. Centrum przekazało, że na terenie Polski nie ma zagrożenia.</description>
-      <pubDate>Sat, 19 Dec 2026 16:38:00 GMT</pubDate>
-      <guid isPermaLink="false">a132d40f14dc</guid>
-      <source url="https://www.rmf24.pl/fakty/polska/news-koniec-alarmu-na-wschodzie-polski-rcb-brak-zagrozenia,nIdn,1031079">RMF24</source>
-    </item>
-    <item>
-      <title>Wiedzą, że może prowadzić do zawału, ale nie badają go. Tylko 13 proc. zna swój wynik</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/6e9e493bb6c9</link>
-      <description>Zaledwie 13 proc. Polaków w wieku 18-65 lat zna przybliżoną wartość swojego cholesterolu LDL, a mniej niż połowa badała poziom cholesterolu w ciągu ostatniego roku. Niepokoją też dane dotyczące osób, u których rozpoznano już hipercholesterolemię. Tylko co piąta regularnie kontroluje poziom cholesterolu – wynika z najnowszego ogólnopolskiego badania.</description>
-      <pubDate>Sat, 19 Dec 2026 16:30:00 GMT</pubDate>
-      <guid isPermaLink="false">6e9e493bb6c9</guid>
-      <source url="https://www.rynekzdrowia.pl/Badania-i-rozwoj/Wiedza-ze-moze-prowadzic-do-zawalu-ale-nie-badaja-go-Tylko-13-proc-zna-swoj-wynik,292209,11.html">Rynek Zdrowia</source>
-    </item>
-    <item>
-      <title>„Zabić papieża”. Przełomowe ustalenia w sprawie zamachu na Jana Pawła II</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/a9e3a4c8a017</link>
-      <description>Ukraiński historyk Serhij Płochij z Uniwersytetu Harvarda w najnowszej książce kwestionuje udział KGB oraz bułgarskich służb w zamachu na Jana Pawła II. Według badacza Mehmet Ali Agca działał z pomocą tureckiej organizacji Szare Wilki, ale bez wsparcia „potężnych sił” ze Wschodu.</description>
-      <pubDate>Sat, 19 Dec 2026 16:18:00 GMT</pubDate>
-      <guid isPermaLink="false">a9e3a4c8a017</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-zabic-papieza-przelomowe-ustalenia-w-sprawie-zamachu-na-jana,nIdn,1031076">RMF24</source>
-    </item>
-    <item>
-      <title>Low Tech Webring Directory</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/79a492afc8fc</link>
-      <description>Article URL: https://emreed.net/LowTech_Directory
-Comments URL: https://news.ycombinator.com/item?id=50966622
-Points: 59
-# Comments: 19</description>
-      <pubDate>Sat, 19 Dec 2026 16:16:56 GMT</pubDate>
-      <guid isPermaLink="false">79a492afc8fc</guid>
-      <source url="https://emreed.net/LowTech_Directory">Hacker News</source>
-    </item>
-    <item>
-      <title>MIT + NO CLAUDE License (MITNC-1.0)</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/da8a37e0b497</link>
-      <description>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc</description>
-      <pubDate>Sat, 19 Dec 2026 16:14:51 GMT</pubDate>
-      <guid isPermaLink="false">da8a37e0b497</guid>
-      <source url="https://github.com/the-shop/mitnc">Hacker News</source>
-    </item>
-    <item>
-      <title>Niegdyś gorszący, dziś jest wizytówką Paryża. Francja bierze kankana pod ochronę</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d2abaec29e53</link>
-      <description>Francja przygotowuje się do oficjalnego uznania kankana za ważny element swojego dziedzictwa kulturowego. Ten energetyczny taniec, niegdyś postrzegany jako skandaliczny i wywrotowy, dziś jest symbolem paryskiego kabaretu i przyciąga turystów z całego świata. Wkrótce może stać się także częścią światowego dziedzictwa niematerialnego UNESCO.</description>
-      <pubDate>Sat, 19 Dec 2026 16:14:00 GMT</pubDate>
-      <guid isPermaLink="false">d2abaec29e53</guid>
-      <source url="https://www.rmf24.pl/fakty/kultura/news-niegdys-gorszacy-dzis-jest-wizytowka-paryza-francja-bierze-k,nIdn,1030429">RMF24</source>
-    </item>
-    <item>
-      <title>Poruszające słowa premiera Tuska do Artura Morańskiego i Jakuba Kulika w Krakowie</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/58f38a1e0437</link>
-      <description>Artur Morański i Jakub Kulik, policjanci, którzy obezwładnili zamachowca podczas krwawego ataku na krakowskim Rynku Głównym, wzięli udział w Wieczorze Kolęd upamiętniającym ofiary tragedii w Krakowie. Funkcjonariusze, którzy sami zostali ciężko ranni, przeszli w orszaku z betlejemskim światłem. W uroczystości zorganizowanej przez stowarzyszenie Siemacha uczestniczył także premier Donald Tusk i prezydent Krakowa Łukasz Gibała. Szef rządu podziękował policjantom i ich rodzinom, zaznaczając, że cała Polska jest z nimi solidarna, bo dali milionom ludzi nadzieję, iż „ludzi dobrej woli jest więcej”.</description>
-      <pubDate>Sat, 19 Dec 2026 16:01:00 GMT</pubDate>
-      <guid isPermaLink="false">58f38a1e0437</guid>
-      <source url="https://www.rmf24.pl/regiony/krakow/news-poruszajace-slowa-premiera-tuska-do-artura-moranskiego-i-jak,nIdn,1031078">RMF24</source>
-    </item>
-    <item>
-      <title>Dzięki temu moje Wi-Fi śmiga jak nigdy. Prosty sposób na szybszy internet w domu</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/0b82490c0d75</link>
-      <description>Masz szybki internet od operatora, a Wi-Fi w domu i tak zamula? Oto proste zmiany, które wprowadzisz samodzielnie w 10 minut.</description>
-      <pubDate>Sat, 19 Dec 2026 16:00:50 GMT</pubDate>
-      <guid isPermaLink="false">0b82490c0d75</guid>
-      <source url="https://antyweb.pl/dzieki-temu-moje-wi-fi-smiga-jak-nigdy-prosty-sposob-na-szybszy-internet-w-domu">Antyweb</source>
-    </item>
-    <item>
-      <title>Ukraine says it has identified suspect in Kyiv car bomb that killed senior general</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/64173852d5ae</link>
-      <description>Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.</description>
-      <pubDate>Sat, 19 Dec 2026 15:59:59 GMT</pubDate>
-      <guid isPermaLink="false">64173852d5ae</guid>
-      <source url="https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
-    </item>
-    <item>
-      <title>Self-hosting your own media considered harmful according to YouTube (2025)</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/bb07ac3fc64e</link>
-      <description>I just received my second community guidelines violation for my video demonstrating the use of LibreELEC on a Raspberry Pi 5, for 4K video playback.
-I purposefully avoid demonstrating any of the tools (with a suffix that rhymes with &quot;car&quot;) that are popularly used to circumvent purchasing movie, TV, and other media content, or any tools that automatically slurp up YouTube content.
-In fact, in my own house, for multiple decades, I&apos;ve purchased physical media (CDs, DVDs, and more recently, Blu-Rays), and only have legally-acquired content on my NAS. Streaming services used to be a panacea but are now fragmented and mostly full of garbage—and lots of ads. We just wanted to be able to watch TV shows and movies without hassle (and I&apos;m happy to pay for physical media that I want to watch).</description>
-      <pubDate>Sat, 19 Dec 2026 15:58:33 GMT</pubDate>
-      <guid isPermaLink="false">bb07ac3fc64e</guid>
-      <source url="https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/">Hacker News</source>
-    </item>
-    <item>
-      <title>Najdroższy jarmark bożonarodzeniowy w Europie. Ile kosztuje świąteczna magia w Tivoli?</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/cdd482c710b2</link>
-      <description>Odwiedziny na jarmarku bożonarodzeniowym w kopenhaskim Tivoli to dla wielu turystów spełnienie świątecznych marzeń. Jednak wyjątkowa atmosfera i bajkowe dekoracje mają swoją cenę – Tivoli uchodzi za najdroższy jarmark świąteczny w Europie. Za wstęp, atrakcje i lokalne przysmaki trzeba tu zapłacić znacznie więcej niż w innych europejskich miastach, co może zaskoczyć nawet najbardziej zapalonych miłośników świątecznych tradycji.</description>
-      <pubDate>Sat, 19 Dec 2026 15:54:00 GMT</pubDate>
-      <guid isPermaLink="false">cdd482c710b2</guid>
-      <source url="https://www.rmf24.pl/fakty/ekonomia/news-najdrozszy-jarmark-bozonarodzeniowy-w-europie-ile-kosztuje-s,nIdn,1030206">RMF24</source>
-    </item>
-    <item>
-      <title>„Wam żadne pikiety nie są straszne”. Mocne słowa burmistrza w obronie szpitala</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/592a26e0e848</link>
-      <description>Zawieszony SOR, 330 pracowników bez wynagrodzeń i wniosek o wygaszenie wszystkich oddziałów. W sobotę 19 grudnia ok. 300 ludzi - mieszkańców, samorządowców i medyków - pikietowało w obronie Szpitala Powiatowego w Lesku. Uczestnicy domagają się rządowego pakietu pomocowego i odblokowania zajętych kont. 21 grudnia w sprawie placówki zbierze się zespół kryzysowy.</description>
-      <pubDate>Sat, 19 Dec 2026 15:46:45 GMT</pubDate>
-      <guid isPermaLink="false">592a26e0e848</guid>
-      <source url="https://www.rynekzdrowia.pl/Finanse-i-zarzadzanie/Wam-zadne-pikiety-nie-sa-straszne-Mocne-slowa-burmistrza-w-obronie-szpitala,292743,1.html">Rynek Zdrowia</source>
-    </item>
-    <item>
-      <title>RCB: Atak powietrzny na Ukrainę zakończony. Nie ma zagrożenia dla Polski</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d05a3ba2c976</link>
-      <description>Rządowe Centrum Bezpieczeństwa poinformowało, że zakończył się rosyjski atak powietrzny na Ukrainę. W kolejnym alercie wysłanym do mieszkańców części Lubelszczyzny i Podkarpacia przekazano, że na terenie Polski nie ma zagrożenia.</description>
-      <pubDate>Sat, 19 Dec 2026 15:40:00 GMT</pubDate>
-      <guid isPermaLink="false">d05a3ba2c976</guid>
-      <source url="https://www.rmf24.pl/fakty/polska/news-rcb-atak-powietrzny-na-ukraine-zakonczony-nie-ma-zagrozenia-,nIdn,1031077">RMF24</source>
-    </item>
-    <item>
-      <title>1Password to stop using Linux devices after fake job interview led to breach</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/2134ee52dfd1</link>
-      <description>Password manager&apos;s postmortem reveals holes in endpoint security and software release controls</description>
-      <pubDate>Sat, 19 Dec 2026 15:15:45 GMT</pubDate>
-      <guid isPermaLink="false">2134ee52dfd1</guid>
-      <source url="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662">Hacker News</source>
-    </item>
-    <item>
-      <title>Miliony na bezpieczeństwo Krakowa pod znakiem zapytania. Problem z wnioskiem miasta</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/552605e08700</link>
-      <description>Kraków może nie otrzymać pełnych 10 mln zł na budowę Centrum Bezpieczeństwa i Monitoringu – nieoficjalnie ustalił reporter RMF FM. MSWiA wskazało, że część elementów inwestycji może nie spełniać warunków programu, z którego miasto powinno ubiegać się o środki.</description>
-      <pubDate>Sat, 19 Dec 2026 15:15:00 GMT</pubDate>
-      <guid isPermaLink="false">552605e08700</guid>
-      <source url="https://www.rmf24.pl/regiony/krakow/news-miliony-na-bezpieczenstwo-krakowa-pod-znakiem-zapytania-prob,nIdn,1031073">RMF24</source>
-    </item>
-    <item>
-      <title>Pożar siłowni w Słupsku. Policja podejrzewa podpalenie, właściciel wskazuje sprawcę</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/fb01cfde7a60</link>
-      <description>Chwile grozy przeżyli w piątek rano klienci Manufaktury Sportu w Słupsku - podczas treningu w obiekcie wybuchł pożar. Wstępne ustalenia policji wskazują, że mogło dojść do podpalenia. Właściciel siłowni ma swoje podejrzenia.</description>
-      <pubDate>Sat, 19 Dec 2026 15:14:00 GMT</pubDate>
-      <guid isPermaLink="false">fb01cfde7a60</guid>
-      <source url="https://www.rmf24.pl/regiony/trojmiasto/news-pozar-silowni-w-slupsku-policja-podejrzewa-podpalenie-wlasci,nIdn,1031074">RMF24</source>
-    </item>
-    <item>
-      <title>Romania accuses Russia of attacking three cargo ships in Nato country&apos;s waters</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d4d299a5fe23</link>
-      <description>Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.</description>
-      <pubDate>Sat, 19 Dec 2026 15:05:05 GMT</pubDate>
-      <guid isPermaLink="false">d4d299a5fe23</guid>
-      <source url="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
-    </item>
-    <item>
-      <title>Letter bomb seized in NI was intended for police station</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/3c972c46f740</link>
-      <description>Police believe the device was intended to be delivered to the police station in Strabane and is &quot;highly likely to be linked&quot; to a series of previous recent incidents.</description>
-      <pubDate>Sat, 19 Dec 2026 14:57:30 GMT</pubDate>
-      <guid isPermaLink="false">3c972c46f740</guid>
-      <source url="https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
-    </item>
-    <item>
-      <title>Atak dronów na statki u wybrzeży Rumunii. Bukareszt mówi o „nieodpowiedzialnej eskalacji”</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/bd7ec2a4696b</link>
-      <description>Trzy statki handlowe zostały zaatakowane przez drony na Morzu Czarnym, w rejonie rumuńskiego portu w Sulinie. Na jednym z nich wybuchł pożar, ewakuowano 13 członków załogi, a kapitan tankowca uznawany jest za zaginionego.</description>
-      <pubDate>Sat, 19 Dec 2026 14:45:00 GMT</pubDate>
-      <guid isPermaLink="false">bd7ec2a4696b</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-atak-dronow-na-statki-u-wybrzezy-rumunii-bukareszt-mowi-o-ni,nIdn,1031069">RMF24</source>
-    </item>
-    <item>
-      <title>Prezes Sony nie pozostawia złudzeń. PlayStation 5 pozostanie z nami jeszcze prze lata</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/5c04b1e5e021</link>
-      <description>PlayStation 5 zadebiutowało już ponad sześć lat temu, ale Sony najwyraźniej nie zamierza przyspieszać zmiany generacji konsol.</description>
-      <pubDate>Sat, 19 Dec 2026 14:30:56 GMT</pubDate>
-      <guid isPermaLink="false">5c04b1e5e021</guid>
-      <source url="https://antyweb.pl/prezes-sony-nie-pozostawia-zludzen-playstation-5-pozostanie-z-nami-jeszcze-prze-lata">Antyweb</source>
-    </item>
-    <item>
-      <title>Goście uciekali przez okna. Wielki pożar restauracji w Moskwie</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/1041f6a9ed43</link>
-      <description>W restauracji Butler w centrum Moskwy wybuchł w piątek pożar, który objął dwa piętra budynku. W chwili zdarzenia w środku było 138 osób, w tym 66 dzieci; dziewięć osób, w tym dziecko, trafiło do szpitala.</description>
-      <pubDate>Sat, 19 Dec 2026 14:23:00 GMT</pubDate>
-      <guid isPermaLink="false">1041f6a9ed43</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-goscie-uciekali-przez-okna-wielki-pozar-restauracji-w-moskwi,nIdn,1031067">RMF24</source>
-    </item>
-    <item>
-      <title>Polacy utknęli na Dominikanie. „Nie wiemy, kiedy wrócimy do Polski”</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d0715e609ea1</link>
-      <description>Grupa polskich turystów utknęła na lotnisku w Punta Cana na Dominikanie. Powodem jest awaria samolotu Polskich Linii Lotniczych LOT, którym podróżni mieli wrócić do Warszawy. Pasażerowie przez wiele godzin czekali na informacje dotyczące dalszej podróży. O sytuacji poinformowali nas słuchacze za pośrednictwem Gorącej Linii RMF FM.</description>
-      <pubDate>Sat, 19 Dec 2026 14:21:00 GMT</pubDate>
-      <guid isPermaLink="false">d0715e609ea1</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-polacy-utkneli-na-dominikanie-nie-wiemy-kiedy-wrocimy-do-pol,nIdn,1031068">RMF24</source>
-    </item>
-    <item>
-      <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/5e63ddd64ea6</link>
-      <description>Article URL: https://twitter.com/mark_k/status/2134189805395120497
-Comments URL: https://news.ycombinator.com/item?id=50965083
-Points: 1239
-# Comments: 496</description>
-      <pubDate>Sat, 19 Dec 2026 14:06:24 GMT</pubDate>
-      <guid isPermaLink="false">5e63ddd64ea6</guid>
-      <source url="https://twitter.com/mark_k/status/2134189805395120497">Hacker News</source>
-    </item>
-    <item>
-      <title>Wołgograd: Pożar w szpitalu wojskowym. Zginęło siedmiu kontraktowych żołnierzy</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/9761a0ed2b8a</link>
-      <description>Siedmiu żołnierzy kontraktowych zginęło w pożarze na terenie wojskowego szpitala w Wołgogradzie – poinformował Południowy Okręg Wojskowy Rosji. Ogień wybuchł w parterowym drewnianym budynku, gdzie mieściła się izolatka dla chorych na gruźlicę.</description>
-      <pubDate>Sat, 19 Dec 2026 13:57:00 GMT</pubDate>
-      <guid isPermaLink="false">9761a0ed2b8a</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-wolgograd-pozar-w-szpitalu-wojskowym-zginelo-siedmiu-kontrak,nIdn,1031066">RMF24</source>
-    </item>
-    <item>
-      <title>West End star &apos;unnerved&apos; after hotel staff entered room</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/2d1738bd18f9</link>
-      <description>Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.</description>
-      <pubDate>Sat, 19 Dec 2026 13:45:40 GMT</pubDate>
-      <guid isPermaLink="false">2d1738bd18f9</guid>
-      <source url="https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&amp;at_campaign=rss">BBC</source>
-    </item>
-    <item>
-      <title>Raporty o rodzinie królewskiej skasowane. W tle relacja Mette-Marit z Epsteinem</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/21ff54a9d5c6</link>
-      <description>Norweska policja miała usunąć z dokumentacji ochrony rodziny królewskiej informacje dotyczące kontaktów Mette-Marit z Jeffreyem Epsteinem – podała telewizja NRK. Sprawę decyzji z 2016 roku bada kontrola wewnętrzna policji; możliwe naruszenie przepisów archiwalnych ma być już przedawnione.</description>
-      <pubDate>Sat, 19 Dec 2026 13:44:00 GMT</pubDate>
-      <guid isPermaLink="false">21ff54a9d5c6</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-raporty-o-rodzinie-krolewskiej-skasowane-w-tle-relacja-mette,nIdn,1031065">RMF24</source>
-    </item>
-    <item>
-      <title>The wastefulness of tech</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/2af6da72d3be</link>
-      <description>I still own an iPhone 8, and this pisses everyone off for some reason. Every time I pull it out, I get teased about it from friends who wonder why I haven&apos;t ...</description>
-      <pubDate>Sat, 19 Dec 2026 13:30:02 GMT</pubDate>
-      <guid isPermaLink="false">2af6da72d3be</guid>
-      <source url="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">Hacker News</source>
     </item>
   </channel>
 </rss>
