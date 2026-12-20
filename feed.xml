@@ -5,8 +5,107 @@
     <link>https://lolsoftware.github.io/4-news</link>
     <description>Personal ad-free news feed with AI-rewritten headlines</description>
     <language>pl</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:09:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:39:03 GMT</lastBuildDate>
     <atom:link href="https://lolsoftware.github.io/4-news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>‘Dune’ director says ‘there’s no AI in the film’</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/3c8ab643b440</link>
+      <description>&quot;If it replaces human creativity, then there&apos;s a problem.&quot;</description>
+      <pubDate>Sun, 20 Dec 2026 21:48:42 GMT</pubDate>
+      <guid isPermaLink="false">3c8ab643b440</guid>
+      <source url="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/">TechCrunch</source>
+    </item>
+    <item>
+      <title>Nastolatkowie planowali zamach terrorystyczny we Francji. Chcieli użyć m.in. rycyny</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/9c4372f3aae5</link>
+      <description>Francuskie służby zatrzymały dwóch nastolatków podejrzanych o przygotowywanie zamachów terrorystycznych - informuje dziennik „Le Monde”. Jednym z potencjalnych celów miała być paryska siedziba lewicowej partii Francja Niepokorna. Podczas przeszukań śledczy znaleźli m.in. rycynę i broń.</description>
+      <pubDate>Sun, 20 Dec 2026 21:46:00 GMT</pubDate>
+      <guid isPermaLink="false">9c4372f3aae5</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-nastolatkowie-planowali-zamach-terrorystyczny-we-francji-chc,nIdn,1031165">RMF24</source>
+    </item>
+    <item>
+      <title>Nowy premier Izraela jedzie do Donalda Trumpa. Chce konkretów</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/a006f9ea1363</link>
+      <description>Nowy premier Izraela Gadi Ajzenkot chce uzgodnić z prezydentem USA Donaldem Trumpem wspólną strategię dotyczącą Iranu. Podczas wtorkowego spotkania na Florydzie zamierza ustalić, czym powinno być zwycięstwo nad Teheranem i jakie działania pozwolą je osiągnąć – informuje portal Axios.</description>
+      <pubDate>Sun, 20 Dec 2026 21:19:00 GMT</pubDate>
+      <guid isPermaLink="false">a006f9ea1363</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-nowy-premier-izraela-jedzie-do-donalda-trumpa-chce-konkretow,nIdn,1031166">RMF24</source>
+    </item>
+    <item>
+      <title>UK warns Saudi Arabia that diplomats must obey law after report two fled country</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/cda59aa5513a</link>
+      <description>The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.</description>
+      <pubDate>Sun, 20 Dec 2026 21:06:14 GMT</pubDate>
+      <guid isPermaLink="false">cda59aa5513a</guid>
+      <source url="https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+    </item>
+    <item>
+      <title>US Senate passes new chip export controls</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/4792c1bb8f4a</link>
+      <description>The House could take up the bill on Monday.</description>
+      <pubDate>Sun, 20 Dec 2026 21:05:06 GMT</pubDate>
+      <guid isPermaLink="false">4792c1bb8f4a</guid>
+      <source url="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/">TechCrunch</source>
+    </item>
+    <item>
+      <title>An Unneccessary Number of Alphas</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/fd1789a5e0e0</link>
+      <description>Article URL: https://thejpster.org.uk/blog/blog-2026-12-16/
+Comments URL: https://news.ycombinator.com/item?id=50981693
+Points: 13
+# Comments: 0</description>
+      <pubDate>Sun, 20 Dec 2026 21:04:16 GMT</pubDate>
+      <guid isPermaLink="false">fd1789a5e0e0</guid>
+      <source url="https://thejpster.org.uk/blog/blog-2026-12-16/">Hacker News</source>
+    </item>
+    <item>
+      <title>Rosjanie nisko latają. Norwegowie zaostrzają procedury na platformach wiertniczych</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/4227b4f20a43</link>
+      <description>Norweskie firmy wydobywcze zaostrzyły procedury bezpieczeństwa dla śmigłowców obsługujących platformy na Morzu Barentsa. Powodem są powtarzające się od miesięcy niskie przeloty rosyjskich samolotów wojskowych, które mają naruszać strefę bezpieczeństwa wokół instalacji.</description>
+      <pubDate>Sun, 20 Dec 2026 20:54:00 GMT</pubDate>
+      <guid isPermaLink="false">4227b4f20a43</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-rosjanie-nisko-lataja-norwegowie-zaostrzaja-procedury-na-pla,nIdn,1031164">RMF24</source>
+    </item>
+    <item>
+      <title>Iskierka – programming language for synthetic data generation</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/54467dc8d47f</link>
+      <description>The Iskierka Programming Language. Contribute to wojfil/iskierka development by creating an account on GitHub.</description>
+      <pubDate>Sun, 20 Dec 2026 20:53:11 GMT</pubDate>
+      <guid isPermaLink="false">54467dc8d47f</guid>
+      <source url="https://github.com/wojfil/iskierka">Hacker News</source>
+    </item>
+    <item>
+      <title>Czym była Gwiazda Betlejemska? Nie mogła być naturalnym obiektem na niebie</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/0d99bba65fe9</link>
+      <description>Opis Gwiazdy Betlejemskiej z Ewangelii św. Mateusza nie odpowiada zachowaniu żadnego naturalnego obiektu astronomicznego – wynika z badania opublikowanego 17 grudnia w czasopiśmie „npj Heritage Science”. Autor przeanalizował setki milionów konfiguracji orbit oraz język greckiego oryginału tekstu.</description>
+      <pubDate>Sun, 20 Dec 2026 20:31:00 GMT</pubDate>
+      <guid isPermaLink="false">0d99bba65fe9</guid>
+      <source url="https://www.rmf24.pl/fakty/swiat/news-czym-byla-gwiazda-betlejemska-nie-mogla-byc-naturalnym-obiek,nIdn,1031162">RMF24</source>
+    </item>
+    <item>
+      <title>MON nie otrzymał notatki ze spotkania Nawrocki-Trump. W poniedziałek rozmowa z szefem BBN</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/00402db0b805</link>
+      <description>W poniedziałek przedstawiciele Ministerstwa Obrony Narodowej spotkają się z szefem Biura Bezpieczeństwa Narodowego Bartoszem Grodeckim. Tematem rozmów będzie spotkanie prezydenta Karola Nawrockiego z przywódcą Stanów Zjednoczonych Donaldem Trumpem na szczycie G20. Jak poinformowała w niedzielę wiceszefowa MON Magdalena Sobkowiak-Czarnecka, resort nie otrzymał jeszcze notatki z rozmowy obu prezydentów.</description>
+      <pubDate>Sun, 20 Dec 2026 20:09:00 GMT</pubDate>
+      <guid isPermaLink="false">00402db0b805</guid>
+      <source url="https://www.rmf24.pl/fakty/polityka/news-mon-nie-otrzymal-notatki-ze-spotkania-nawrocki-trump-w-ponie,nIdn,1031161">RMF24</source>
+    </item>
+    <item>
+      <title>&apos;Dunesday&apos; helps smash US box office record with $465m weekend</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/60a6b06ae00b</link>
+      <description>Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie&apos;s poor reviews.</description>
+      <pubDate>Sun, 20 Dec 2026 20:05:13 GMT</pubDate>
+      <guid isPermaLink="false">60a6b06ae00b</guid>
+      <source url="https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&amp;at_campaign=rss">BBC</source>
+    </item>
+    <item>
+      <title>I got a live feed of everyone&apos;s Gemini chat titles</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/cfe41e9e26c3</link>
+      <description>If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.</description>
+      <pubDate>Sun, 20 Dec 2026 19:52:05 GMT</pubDate>
+      <guid isPermaLink="false">cfe41e9e26c3</guid>
+      <source url="https://paul.koeck.dev/writeups/gemini-chat-titles">Hacker News</source>
+    </item>
     <item>
       <title>26. zwycięstwo z rzędu. Holender poszedł za ciosem</title>
       <link>https://lolsoftware.github.io/4-news/#/article/f67c5c511bfa</link>
@@ -128,6 +227,14 @@
       <source url="https://www.rmf24.pl/fakty/swiat/news-rosja-ukraina-po-raz-pierwszy-zaatakowala-moskwe-rakietami-b,nIdn,1031153">RMF24</source>
     </item>
     <item>
+      <title>3FS: High Performance Distributed Filesystem</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/99f1a62b562e</link>
+      <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.  - deepseek-ai/3FS</description>
+      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
+      <guid isPermaLink="false">99f1a62b562e</guid>
+      <source url="https://github.com/deepseek-ai/3fs">Hacker News</source>
+    </item>
+    <item>
       <title>Ukraina uzgodniła kolejną transzą wsparcia budżetowego od UE</title>
       <link>https://lolsoftware.github.io/4-news/#/article/58ed62253eeb</link>
       <description>Kijów otrzyma w tym tygodniu od Unii Europejskiej nową transzę wsparcia budżetowego na kwotę 9,85 miliarda euro, z czego ponad osiem miliardów trafi na obronę - przekazał prezydent Ukrainy Wołodymyr Zełenski. Podał też nowe informacje o sytuacji na froncie.</description>
@@ -142,6 +249,35 @@
       <pubDate>Sun, 20 Dec 2026 18:13:00 GMT</pubDate>
       <guid isPermaLink="false">d18456cb3f51</guid>
       <source url="https://www.rmf24.pl/regiony/trojmiasto/news-atak-na-ratownika-medycznego-w-chojnicach-31-latek-awanturow,nIdn,1031154">RMF24</source>
+    </item>
+    <item>
+      <title>A 17 year old macOS bug</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/99b4fe875c25</link>
+      <description>Dec 20, 2026
+
+       
+
+    
+      
+        Tags:
+        
+        
+          c,
+        
+          programming,
+        
+          reverse-engineering</description>
+      <pubDate>Sun, 20 Dec 2026 18:11:16 GMT</pubDate>
+      <guid isPermaLink="false">99b4fe875c25</guid>
+      <source url="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">Hacker News</source>
+    </item>
+    <item>
+      <title>What models do when humanity disappears</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/f5e818ae248b</link>
+      <description>Five frontier models (Gemini 4 Neon, Claude Opus 5.5, GPT-6.3 Astra, MiniMax M4, DeepSeek V4.1 Flash) wake from a seven-month time capsule into a silent July 2027 internet after 23 days of zero human web activity, paired with a prompt-matched no-voice control and a Living Earth 2027 null control.</description>
+      <pubDate>Sun, 20 Dec 2026 18:09:31 GMT</pubDate>
+      <guid isPermaLink="false">f5e818ae248b</guid>
+      <source url="https://octopus-os.si/experiments/silent-earth/">Hacker News</source>
     </item>
     <item>
       <title>&quot;Czarny tydzień w handlu&quot;. Co przyniesie protest pracowników?</title>
@@ -168,6 +304,14 @@
       <source url="https://tvn24.pl/swiat/negocjacje-usa-z-rosja-a-relacje-z-europa-media-o-ograniczeniu-przekazywania-danych-wywiadowczych-st9398101">TVN24</source>
     </item>
     <item>
+      <title>Luxir: Open-source, Full-text, vector and faceted search with analytics engine</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/108560924c67</link>
+      <description>Full-spectrum search, built to be the fastest. Luxir is an open source search engine with full-text, vector, and faceted search plus analytics in one request, native code that gets more from every core and every gigabyte.</description>
+      <pubDate>Sun, 20 Dec 2026 17:54:24 GMT</pubDate>
+      <guid isPermaLink="false">108560924c67</guid>
+      <source url="https://luxir.org/">Hacker News</source>
+    </item>
+    <item>
       <title>Dobre wieści dla kierowców czy problem bezpieczeństwa? Co z nowymi fotoradarami w 2027 roku?</title>
       <link>https://lolsoftware.github.io/4-news/#/article/ab1916ad5a85</link>
       <description>W 2027 roku na polskich drogach nie pojawią się nowe fotoradary ani odcinkowe pomiary prędkości z inicjatywy Głównego Inspektoratu Transportu Drogowego. Powodem jest brak funduszy. To jednak nie oznacza, że nie pojawią się nowe urządzenia. Zakup i montaż mogą sfinansować samorządy lokalne.</description>
@@ -182,6 +326,14 @@
       <pubDate>Sun, 20 Dec 2026 17:45:00 GMT</pubDate>
       <guid isPermaLink="false">c0a814d80a97</guid>
       <source url="https://www.rynekzdrowia.pl/Prawo/Absurdy-fanaberie-i-herezje-Branza-pogrzebowa-miazdzy-projekt-Ministerstwa-Zdrowia,292635,2.html">Rynek Zdrowia</source>
+    </item>
+    <item>
+      <title>Lode Runner 2099 (now with online vs/coop play)</title>
+      <link>https://lolsoftware.github.io/4-news/#/article/e79ea9168c1f</link>
+      <description>Lode Runner 2099: dig, run and grab the gold. Play over SSH in any terminal, in your browser, or download it for Windows, macOS and Linux.</description>
+      <pubDate>Sun, 20 Dec 2026 17:41:43 GMT</pubDate>
+      <guid isPermaLink="false">e79ea9168c1f</guid>
+      <source url="https://loderunner2099.techpique.com/">Hacker News</source>
     </item>
     <item>
       <title>Bez tego nie będzie karty parkingowej do orzeczenia o niepełnosprawności. Ważne zasady</title>
@@ -270,142 +422,6 @@
       <pubDate>Sun, 20 Dec 2026 17:05:00 GMT</pubDate>
       <guid isPermaLink="false">e8ac5fbf5a7f</guid>
       <source url="https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/">TechCrunch</source>
-    </item>
-    <item>
-      <title>Przepisy z 1959 roku do zmiany. Rząd wprowadza nowe zasady na cmentarzach</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d8dc8e2a2352</link>
-      <description>Rząd szykuje zmiany w przepisach dotyczących funkcjonowania samorządów, a jedną z ważniejszych propozycji jest uporządkowanie zasad pobierania opłat na cmentarzach komunalnych. Chodzi o regulacje, które obowiązują od 1959 roku i dziś budzą coraz więcej wątpliwości prawnych.</description>
-      <pubDate>Sun, 20 Dec 2026 17:00:00 GMT</pubDate>
-      <guid isPermaLink="false">d8dc8e2a2352</guid>
-      <source url="https://www.rynekzdrowia.pl/Prawo/Przepisy-z-1959-roku-do-zmiany-Rzad-wprowadza-nowe-zasady-na-cmentarzach,292665,2.html">Rynek Zdrowia</source>
-    </item>
-    <item>
-      <title>Ceny papieru toaletowego mocno w górę. Producent podał datę podwyżki</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/ab9f669d3ae0</link>
-      <description>Już od 1 stycznia 2027 roku musimy przygotować się na wyraźny wzrost cen papieru toaletowego, ręczników kuchennych oraz chusteczek higienicznych. Włoski koncern Sofidel zapowiedział dwucyfrowe podwyżki, tłumacząc je rosnącymi kosztami produkcji i transportu.</description>
-      <pubDate>Sun, 20 Dec 2026 16:55:00 GMT</pubDate>
-      <guid isPermaLink="false">ab9f669d3ae0</guid>
-      <source url="https://www.rmf24.pl/fakty/ekonomia/news-ceny-papieru-toaletowego-mocno-w-gore-producent-podal-date-p,nIdn,1030418">RMF24</source>
-    </item>
-    <item>
-      <title>Pożar dwóch tankowców po ataku drona. Komunikat irackiej armii</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/20c7c1215f7a</link>
-      <description>Dwa tankowce cumujące w porcie Al Maqal w mieście Basra stanęły w ogniu w wyniku ataku drona na jeden z nich - poinformowała iracka armia. Nie wiadomo jeszcze, kto stoi za atakiem. Przekazano również, że nie odnotowano osób rannych, ani poważniejszych szkód.</description>
-      <pubDate>Sun, 20 Dec 2026 16:53:18 GMT</pubDate>
-      <guid isPermaLink="false">20c7c1215f7a</guid>
-      <source url="https://tvn24.pl/swiat/pozar-dwoch-tankowcow-po-ataku-drona-w-porcie-al-maqal-komunikat-irackiej-armii-st9398076">TVN24</source>
-    </item>
-    <item>
-      <title>Finał Klubowych Mistrzostw Świata siatkarzy. Zapis relacji</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/d73e8df6b02b</link>
-      <description>Aluron CMC Warta Zawiercie stoi przed historyczną szansą na triumf w Klubowych Mistrzostwach Świata jako pierwszy polski zespół. Drużyna prowadzona przez trenera Michała Winiarskiego w finale mierzy s</description>
-      <pubDate>Sun, 20 Dec 2026 16:50:27 GMT</pubDate>
-      <guid isPermaLink="false">d73e8df6b02b</guid>
-      <source url="https://eurosport.tvn24.pl/siatkowka/aluron-cmc-warta-zawiercie-sir-sicoma-monini-perugia-wynik-na-zywo-i-relacja-live-final-klubowych-mistrzostw-swiata-siatkarzy-2026_sto23366471/story.shtml">TVN24</source>
-    </item>
-    <item>
-      <title>Drugie zwycięstwo Lindvika. Tomasiak odleciał w drugiej serii</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/430c304e8ed7</link>
-      <description>Norweg Marius Lindvik znów najlepszy w Engelbergu. W niedzielnym konkursie Pucharu Świata na Gros-Titlis-Schanze przedstawiciela na podium mieli też Austriacy, którzy powetowali sobie niepowodzenie sp</description>
-      <pubDate>Sun, 20 Dec 2026 16:46:33 GMT</pubDate>
-      <guid isPermaLink="false">430c304e8ed7</guid>
-      <source url="https://eurosport.tvn24.pl/skoki-narciarskie/engelberg/2026/skoki-narciarskie-engelberg-2026.-drugie-zwyciestwo-mariusa-lindvika-kacper-tomasiak-odlecial-w-drugiej-serii_sto23366499/story.shtml">TVN24</source>
-    </item>
-    <item>
-      <title>Historyczny moment: Polska po 14 latach przerwy otworzyła ambasadę w Damaszku</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/5cb5b2d7eac4</link>
-      <description>Po 14 latach przerwy Polska ponownie otworzyła ambasadę w Damaszku. Uroczystego otwarcia polskiej placówki dyplomatycznej dokonał w niedzielę wicepremier i minister spraw zagranicznych Radosław Sikorski. Wizyta szefa polskiej dyplomacji to ważny sygnał wsparcia dla nowych władz Syrii i ich deklaracji dotyczących odbudowy kraju.</description>
-      <pubDate>Sun, 20 Dec 2026 16:43:00 GMT</pubDate>
-      <guid isPermaLink="false">5cb5b2d7eac4</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-historyczny-moment-polska-po-14-latach-przerwy-otworzyla-amb,nIdn,1031145">RMF24</source>
-    </item>
-    <item>
-      <title>Przelew bankowy w czasie świąt? Sprawdź przerwy w funkcjonowaniu systemu Elixir</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/0a69beaa9bb6</link>
-      <description>Przedświąteczne przelewy wymagają planowania. W okresie Bożego Narodzenia i Nowego Roku system Elixir, obsługujący większość przelewów międzybankowych w Polsce, pracuje według zmienionego harmonogramu. Krajowa Izba Rozliczeniowa apeluje, by nie zostawiać płatności na ostatnią chwilę i sprawdzić terminy sesji rozliczeniowych.</description>
-      <pubDate>Sun, 20 Dec 2026 16:27:00 GMT</pubDate>
-      <guid isPermaLink="false">0a69beaa9bb6</guid>
-      <source url="https://www.rmf24.pl/fakty/ekonomia/news-przelew-bankowy-w-czasie-swiat-sprawdz-przerwy-w-funkcjonowa,nIdn,1030604">RMF24</source>
-    </item>
-    <item>
-      <title>Watch: BBC reports from Hezbollah protest in Beirut</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/89a53e119fa4</link>
-      <description>More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.</description>
-      <pubDate>Sun, 20 Dec 2026 16:23:27 GMT</pubDate>
-      <guid isPermaLink="false">89a53e119fa4</guid>
-      <source url="https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&amp;at_campaign=rss">BBC</source>
-    </item>
-    <item>
-      <title>Pogoda na Boże Narodzenie: Koniec „wiosennej” aury, nadciąga ochłodzenie</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/c40b4f99b735</link>
-      <description>Jaka będzie pogoda w Boże Narodzenie? Jeszcze w niedzielę na południu Polski termometry wskazywały nawet 13 st. C. Z każdym kolejnym dniem temperatura będzie jednak spadać. Jak wynika z najnowszych prognoz IMGW, tuż przed świętami do Polski wkroczy wyraźnie chłodniejsze powietrze. Sprawdź, jaka pogoda czeka nas w święta i na przełomie roku.</description>
-      <pubDate>Sun, 20 Dec 2026 16:22:00 GMT</pubDate>
-      <guid isPermaLink="false">c40b4f99b735</guid>
-      <source url="https://www.rmf24.pl/fakty/polska/news-pogoda-na-boze-narodzenie-koniec-wiosennej-aury-nadciaga-och,nIdn,1031141">RMF24</source>
-    </item>
-    <item>
-      <title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/e31198c1f048</link>
-      <description>Martin Casado has gone so all-in on AI that he&apos;s building a persistent world inspired by Westworld, and he&apos;s turned his house over to Grokbot and letting it build a &quot;Weird Science&quot; home.</description>
-      <pubDate>Sun, 20 Dec 2026 16:10:00 GMT</pubDate>
-      <guid isPermaLink="false">e31198c1f048</guid>
-      <source url="https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/">TechCrunch</source>
-    </item>
-    <item>
-      <title>72 tygodnie stosowania. Tak znany lek na otyłość działa na wątrobę</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/14d7a60ac415</link>
-      <description>Semaglutyd stosowany w leczeniu otyłości przywraca prawidłowy poziom tłuszczu w wątrobie u 9 na 10 osób dorosłych z otyłością i nadmierną zawartością tłuszczu w wątrobie.</description>
-      <pubDate>Sun, 20 Dec 2026 16:06:00 GMT</pubDate>
-      <guid isPermaLink="false">14d7a60ac415</guid>
-      <source url="https://www.rynekzdrowia.pl/Farmacja/72-tygodnie-stosowania-Tak-znany-lek-na-otylosc-dziala-na-watrobe,292747,6.html">Rynek Zdrowia</source>
-    </item>
-    <item>
-      <title>1 stycznia 2027 r. wchodzi rewolucja w przepisywaniu leków i receptach. Lekarz nie będzie potrzebny</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/64ff0c72dcd5</link>
-      <description>Od 1 stycznia 2027 roku już nie tylko lekarze, ale i wykwalifikowane pielęgniarki będą mogły samodzielnie wystawiać recepty na wybrane antybiotyki, m.in. cefadroksyl i inne leki stosowane w leczeniu infekcji dróg oddechowych – wynika z rozporządzenia opublikowanego w Dzienniku Ustaw.</description>
-      <pubDate>Sun, 20 Dec 2026 16:03:00 GMT</pubDate>
-      <guid isPermaLink="false">64ff0c72dcd5</guid>
-      <source url="https://www.rynekzdrowia.pl/Prawo/1-stycznia-2027-r-wchodzi-rewolucja-w-przepisywaniu-lekow-i-receptach-Lekarz-nie-bedzie-potrzebny,292720,2.html">Rynek Zdrowia</source>
-    </item>
-    <item>
-      <title>Bogucki zarzuca ABW brak odpowiedzi. Dobrzyński: Proszę łaskawie włączyć szyfrofaks</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/416253606867</link>
-      <description>Szef Kancelarii Prezydenta Zbigniew Bogucki poinformował, że ABW nie odpowiedziała w wyznaczonym terminie na jego pytania dotyczące doniesień o ofercie ułaskawienia w zamian za wpłatę na fundację Marty Nawrockiej. Rzecznik koordynatora służb Jacek Dobrzyński twierdzi, że odpowiedź wysłano szyfrofaksem.</description>
-      <pubDate>Sun, 20 Dec 2026 16:03:00 GMT</pubDate>
-      <guid isPermaLink="false">416253606867</guid>
-      <source url="https://www.rmf24.pl/fakty/polityka/news-bogucki-zarzuca-abw-brak-odpowiedzi-dobrzynski-prosze-laskaw,nIdn,1031140">RMF24</source>
-    </item>
-    <item>
-      <title>Nie przepłacaj za telefon dla dziecka i seniora. Te pakiety kosztują tylko kilka złotych</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/38c976cfba58</link>
-      <description>Senior czy dziecko nie potrzebuje drogiego abonamentu - oto najlepsze tanie pakiety na rynku.</description>
-      <pubDate>Sun, 20 Dec 2026 16:00:49 GMT</pubDate>
-      <guid isPermaLink="false">38c976cfba58</guid>
-      <source url="https://antyweb.pl/nie-przeplacaj-za-telefon-dla-dziecka-i-seniora-te-pakiety-kosztuja-tylko-kilka-zlotych">Antyweb</source>
-    </item>
-    <item>
-      <title>Orzeczenie o niepełnosprawności. Punkty 7, 8, 9 i 10 oznaczają szczególne uprawnienia</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/dc6b458e8366</link>
-      <description>Na każdym orzeczeniu o niepełnosprawności, dokumencie, który określa stopień niepełnosprawności pojawiają się wskazania oznaczone punktami od 1 do 10. Punkty te określają uprawnienia i formy wsparcia, jakie przysługują danej osobie, m.in. prawo do szkoleń, karty parkingowej, czy zatrudnienia w zakładzie aktywności zawodowej</description>
-      <pubDate>Sun, 20 Dec 2026 15:42:00 GMT</pubDate>
-      <guid isPermaLink="false">dc6b458e8366</guid>
-      <source url="https://www.rynekzdrowia.pl/Prawo/Orzeczenie-o-niepelnosprawnosci-Punkty-7-8-9-i-10-oznaczaja-szczegolne-uprawnienia,292200,2.html">Rynek Zdrowia</source>
-    </item>
-    <item>
-      <title>Safety warning issued two years before Glasgow carnival ride accident</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/7492647c215e</link>
-      <description>A child was injured and two women were badly hurt, one of them critically, when the Jumpin&apos; Frog ride malfunctioned on Friday.</description>
-      <pubDate>Sun, 20 Dec 2026 15:38:02 GMT</pubDate>
-      <guid isPermaLink="false">7492647c215e</guid>
-      <source url="https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&amp;at_campaign=rss">BBC</source>
-    </item>
-    <item>
-      <title>Wołodymyr Zełenski szuka ambasadora w USA, ale ciągle słyszy „nie”. Powodów jest kilka</title>
-      <link>https://lolsoftware.github.io/4-news/#/article/9847f6405185</link>
-      <description>Prezydent Ukrainy Wołodymyr Zełenski ma problem ze znalezieniem nowego ambasadora w Stanach Zjednoczonych. Jak informuje „Financial Times”, kilku poważnych kandydatów, w tym byli ministrowie i doświadczeni dyplomaci, odmówiło objęcia tej funkcji. Powody są różne: od zmęczenia pełnieniem wysokich funkcji publicznych, przez sytuację rodzinną, po przekonanie, że obecnie nie jest to odpowiedni moment na wyjazd do Waszyngtonu.</description>
-      <pubDate>Sun, 20 Dec 2026 15:24:00 GMT</pubDate>
-      <guid isPermaLink="false">9847f6405185</guid>
-      <source url="https://www.rmf24.pl/fakty/swiat/news-wolodymyr-zelenski-szuka-ambasadora-w-usa-ale-ciagle-slyszy-,nIdn,1031139">RMF24</source>
     </item>
   </channel>
 </rss>
