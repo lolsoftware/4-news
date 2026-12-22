@@ -1,0 +1,13 @@
+{
+  "id": "6dc9b7e92f2c",
+  "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+  "originalTitle": "OpenWrt 25.12.7 fixes critical vulnerability",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://lwn.net/Articles/1115634/",
+  "publishedAt": "2026-12-22T13:37:05.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div><main>\n<p><a href=\"https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000092.html\">Version\n25.12.7</a> of the OpenWrt router distribution has been released. This release\naddresses a number of security problems, including a flaw in the <a href=\"https://openwrt.org/docs/guide-user/services/webserver/http.uhttpd\">uHTTPd</a> web server\nthat would allow anyone who can reach the web interface to run commands as root\nwithout authentication. OpenWrt's default firewall settings block access to\nuHTTPd from the WAN, but any attacker with access to the LAN or another network\nallowed to reach the web interface could run commands as root. There are also\nfixes for vulnerabilities in several other components; see the release notes for\na full list. Updating is strongly recommended.</p><br clear=\"all\"><hr> </main></div></div>",
+  "image": null,
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}

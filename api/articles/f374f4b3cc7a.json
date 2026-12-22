@@ -1,0 +1,13 @@
+{
+  "id": "f374f4b3cc7a",
+  "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+  "originalTitle": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://apollo.rokas.dev/",
+  "publishedAt": "2026-12-22T14:07:34.000Z",
+  "content": "<p>Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11.\nInspiration: years ago here on HN I found lofiatc.com which played lofi music with live air traffic control audio. It shut down over audio stream licensing issues. It was an interesting idea that I wanted to revive.\nIt was difficult to find live voice streams that are calm enough not to distract and can also be licensed. I'm based in the UK where restreaming radio not meant for you can also be a legal offence. I looked at airport, police, marine and taxi radio and tried computer-generated voices before settling on NASA's recordings.\nDuring Apollo 11 NASA recorded Mission Control's internal voice channels on tapes. The University of Texas at Dallas digitised them and they're available on the Internet Archive. I took some of these recordings and cut them into short clips, using Silero VAD to find the speech and Whisper to transcribe it, both running locally on my macbook. I also removed some of the hum and buzz, dropped a tape with lots of echo and filtered out clips where someone is named.\nThe music is generated live in your browser with just Javascript and Web Audio API without prerecorded loops and AI. There's a default ambient mode which plays long chords with the mood changing every 10-20 minutes and an experimental lofi mode with 3-5 minute tracks.\nComments URL: https://news.ycombinator.com/item?id=51006898\nPoints: 46\n# Comments: 25</p>",
+  "image": null,
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
