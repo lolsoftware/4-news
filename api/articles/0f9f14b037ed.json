@@ -1,0 +1,13 @@
+{
+  "id": "0f9f14b037ed",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "source": "TechCrunch",
+  "category": "Tech",
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "publishedAt": "2026-12-26T21:30:32.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div>\n<div><p><span>In Brief</span></p><div>\n<p>Posted:</p> <p><time datetime=\"2026-12-26T13:30:32-08:00\">1:30 PM PST · December 26, 2026</time></p></div>\n</div> <div>\n<p id=\"speakable-summary\">Even before <a href=\"https://techcrunch.com/2026/11/01/binance-resumes-withdrawals-following-6-3-billion-breach/\">a $6.3 billion hack</a> prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to <a rel=\"nofollow\" href=\"https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b\">a new report in The Wall Street Journal</a>.</p>\n\n<p>The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.</p> <p>The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.</p>\n\n<p>For example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.</p>\n\n<p>Binance told the WSJ that it was aware of the breaches and had addressed them at the time.</p>\n</div> </div><div><div>\n\t<div> <div> <h3>Newsletters</h3> </div> <p>Subscribe for the industry’s biggest tech news</p>\n\t</div>\n\t<form method=\"POST\" action=\"/\"> </form> </div> <div>\n\n<h2>Related</h2> </div> <p>\n<h2 id=\"h-latest-in\">Latest in Security</h2>\n</p> </div></div>",
+  "image": "images/a62a8558684d.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
