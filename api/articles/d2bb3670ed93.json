@@ -1,0 +1,13 @@
+{
+  "id": "d2bb3670ed93",
+  "title": "Global Blackboard service outage due to security incident",
+  "originalTitle": "Global Blackboard service outage due to security incident",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+  "publishedAt": "2026-12-26T16:09:16.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <!-- postmortem if it's published --> <!-- incident updates in reverse order --> <div> <h2> Update </h2> <div> <p><span>Our investigation remains ongoing. We have made progress investigating and remediating the security issue that led us to take Blackboard LMS offline. <p>We will provide an additional update by 2pm EST</p></span> </p> <p> Posted <span data-datetime-unix=\"1798304380000\"></span>Dec <var data-var=\"date\">26</var>, <var data-var=\"year\">2026</var> - <var data-var=\"time\">11:59</var> EST </p> </div> </div> <div> <h2> Investigating </h2> <div> <p><span>We are investigating a security incident affecting Blackboard LMS. As a precaution, we are taking Blackboard LMS offline while we investigate and work to restore service safely. <br>We understand this disrupts teaching and learning, and our teams are working on this around the clock to bring systems back only when we are confident to do so.  <br>This is ongoing and we will post our next update by Noon EST, December 26, 2026.</span> </p> <p> Posted <span data-datetime-unix=\"1798278425000\"></span>Dec <var data-var=\"date\">26</var>, <var data-var=\"year\">2026</var> - <var data-var=\"time\">04:47</var> EST </p> </div> </div> <!-- affected components --> <p> This incident affects: Global (Blackboard - SaaS - Global). </p> </div></div>",
+  "image": "images/1cae4aeecaa9.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
