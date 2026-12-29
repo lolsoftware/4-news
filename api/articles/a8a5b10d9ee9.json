@@ -1,0 +1,13 @@
+{
+  "id": "a8a5b10d9ee9",
+  "title": "Big scientific publisher down for five days due to cybersecurity incident",
+  "originalTitle": "Big scientific publisher down for five days due to cybersecurity incident",
+  "source": "Ars Technica",
+  "category": "Tech",
+  "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+  "publishedAt": "2026-12-28T15:13:05.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div> <p><a href=\"https://www.linkedin.com/messaging/\">A statement</a> on the company’s LinkedIn page is slightly more forthcoming. “Internal teams are working with urgency alongside external cybersecurity specialists to determine the scope of the incident,” it reads. “The team has proactively suspended some systems for security reasons while they investigate.”</p>\n<p>By “some systems,” they apparently mean anything involving serving web pages. The suspension has not only taken down the journal content, but also the systems that researchers use to submit papers and handle their peer review, which will presumably create a considerable hiccup in the publishing pipeline. (The site that provides the press with embargoed early access to publications is also down.)</p>\n<p>So far, there is no indication of when any service might be restored. We have reached out to Nature’s press office, and were relieved to see that the message went through and generated an automated response. That response, however, indicated that its press people weren’t expected to be back at work until January 4th.</p> </div></div>",
+  "image": "images/04711c97a851.webp",
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
