@@ -1,0 +1,13 @@
+{
+  "id": "28c642d6e4e6",
+  "title": "Niri 26.12 Released",
+  "originalTitle": "Niri 26.12 Released",
+  "source": "Hacker News",
+  "category": "Tech",
+  "url": "https://lwn.net/Articles/1117144/",
+  "publishedAt": "2026-12-31T14:58:42.000Z",
+  "content": "<div id=\"readability-page-1\" class=\"page\"><div>\n<div><p>[Posted December 31, 2026 by jzb] </p></div>\n<div><main>\n<p><a href=\"https://github.com/niri-wm/niri/releases/tag/v26.12\">Version\n26.12</a> of the <a href=\"https://github.com/niri-wm/niri#readme\">niri</a>\nscrollable-tiling Wayland compositor has been released. Some of the notable\nchanges in this release include new keybinding features for creating shortcuts,\naddition of remote access features, enhancements for ultra-wide monitors, and\nmany other improvements. LWN <a href=\"https://lwn.net/Articles/1025866/\">covered</a> niri in July 2025.</p>\n\n<br clear=\"all\"><hr> <form action=\"/Login/\" method=\"post\"> to post comments </form></main></div> <!-- ArticleText -->\n</div></div>",
+  "image": null,
+  "readingTimeMin": 1,
+  "titleStatus": "skipped"
+}
